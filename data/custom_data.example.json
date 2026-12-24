@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "chips": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [
+      {
+        "id": "custom-exe6-chip-0001",
+        "version": 6,
+        "number": null,
+        "name": "追加チップ例",
+        "code": "*",
+        "chip_class": "standard",
+        "mb": 20,
+        "is_event": false,
+        "source": "custom_data.json"
+      }
+    ]
+  },
+  "programs": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": []
+  },
+  "patch_cards": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": []
+  }
+}
+

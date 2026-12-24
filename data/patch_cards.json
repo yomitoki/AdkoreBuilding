@@ -1,0 +1,7943 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-14T09:37:42.625475+00:00",
+  "sources": {
+    "4": "https://warewareguide.com/rockmanexe4/kaizou-card/",
+    "5": "https://exenetbattle.donburako.com/cardlistexe5.html",
+    "6": "https://exenetbattle.donburako.com/cardlistexe6.html"
+  },
+  "cards": {
+    "4": [
+      {
+        "id": "exe4-001",
+        "version": 4,
+        "name": "マックスHPを強化",
+        "capacity_mb": null,
+        "address": "0A",
+        "parameters": [
+          "HP + 100"
+        ],
+        "abilities": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 100"
+        ],
+        "traits": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 100"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part1",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-002",
+        "version": 4,
+        "name": "マックスHPを強化",
+        "capacity_mb": null,
+        "address": "0C",
+        "parameters": [
+          "HP + 100"
+        ],
+        "abilities": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 100"
+        ],
+        "traits": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 100"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part1",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-003",
+        "version": 4,
+        "name": "マックスHPを強化",
+        "capacity_mb": null,
+        "address": "0B",
+        "parameters": [
+          "HP + 150"
+        ],
+        "abilities": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 150"
+        ],
+        "traits": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 150"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part1",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-004",
+        "version": 4,
+        "name": "マックスHPを強化",
+        "capacity_mb": null,
+        "address": "0A",
+        "parameters": [
+          "HP + 150"
+        ],
+        "abilities": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 150"
+        ],
+        "traits": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 150"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part1",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-005",
+        "version": 4,
+        "name": "マックスHPを強化",
+        "capacity_mb": null,
+        "address": "0A",
+        "parameters": [
+          "HP + 200"
+        ],
+        "abilities": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 200"
+        ],
+        "traits": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 200"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part1",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-006",
+        "version": 4,
+        "name": "マックスHPを強化",
+        "capacity_mb": null,
+        "address": "0B",
+        "parameters": [
+          "HP + 200"
+        ],
+        "abilities": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 200"
+        ],
+        "traits": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 200"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part1",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-007",
+        "version": 4,
+        "name": "マックスHPを強化",
+        "capacity_mb": null,
+        "address": "0C",
+        "parameters": [
+          "HP + 250"
+        ],
+        "abilities": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 250"
+        ],
+        "traits": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 250"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part1",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-008",
+        "version": 4,
+        "name": "マックスHPを強化",
+        "capacity_mb": null,
+        "address": "0A",
+        "parameters": [
+          "HP + 250"
+        ],
+        "abilities": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 250"
+        ],
+        "traits": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 250"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part1",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-009",
+        "version": 4,
+        "name": "マックスHPを強化",
+        "capacity_mb": null,
+        "address": "0A",
+        "parameters": [
+          "HP + 300"
+        ],
+        "abilities": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 300"
+        ],
+        "traits": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 300"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part1",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-010",
+        "version": 4,
+        "name": "マックスHPを強化",
+        "capacity_mb": null,
+        "address": "0B",
+        "parameters": [
+          "HP + 300"
+        ],
+        "abilities": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 300"
+        ],
+        "traits": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 300"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part1",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-011",
+        "version": 4,
+        "name": "ファーストバリア",
+        "capacity_mb": null,
+        "address": "0C",
+        "parameters": [],
+        "abilities": [
+          "ファーストバリア",
+          "バトル開始時、バリア100展開"
+        ],
+        "traits": [
+          "ファーストバリア",
+          "バトル開始時、バリア100展開"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part1",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-012",
+        "version": 4,
+        "name": "バスターを改造",
+        "capacity_mb": null,
+        "address": "0A",
+        "parameters": [],
+        "abilities": [
+          "バスターを改造",
+          "ブラインド効果追加"
+        ],
+        "traits": [
+          "バスターを改造",
+          "ブラインド効果追加"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part1",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-013",
+        "version": 4,
+        "name": "バスターを改造",
+        "capacity_mb": null,
+        "address": "0A",
+        "parameters": [],
+        "abilities": [
+          "バスターを改造",
+          "草パネル効果追加"
+        ],
+        "traits": [
+          "バスターを改造",
+          "草パネル効果追加"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part1",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-014",
+        "version": 4,
+        "name": "パネルチェンジ",
+        "capacity_mb": null,
+        "address": "0D",
+        "parameters": [],
+        "abilities": [
+          "パネルチェンジ",
+          "移動後、メタルパネルに変化"
+        ],
+        "traits": [
+          "パネルチェンジ",
+          "移動後、メタルパネルに変化"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part1",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-015",
+        "version": 4,
+        "name": "パネルチェンジ",
+        "capacity_mb": null,
+        "address": "0D",
+        "parameters": [],
+        "abilities": [
+          "パネルチェンジ",
+          "移動後、ヒビパネルに変化"
+        ],
+        "traits": [
+          "パネルチェンジ",
+          "移動後、ヒビパネルに変化"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part1",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-016",
+        "version": 4,
+        "name": "パネルチェンジ",
+        "capacity_mb": null,
+        "address": "0D",
+        "parameters": [],
+        "abilities": [
+          "パネルチェンジ",
+          "移動後、穴パネルに変化"
+        ],
+        "traits": [
+          "パネルチェンジ",
+          "移動後、穴パネルに変化"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part1",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-017",
+        "version": 4,
+        "name": "カスタム",
+        "capacity_mb": null,
+        "address": "0A",
+        "parameters": [],
+        "abilities": [
+          "カスタム",
+          "カスタム画面のチップが+2枚"
+        ],
+        "traits": [
+          "カスタム",
+          "カスタム画面のチップが+2枚"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part1",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-018",
+        "version": 4,
+        "name": "メガフォルダ",
+        "capacity_mb": null,
+        "address": "0D",
+        "parameters": [],
+        "abilities": [
+          "メガフォルダ",
+          "メガクラスチップ上限+2枚"
+        ],
+        "traits": [
+          "メガフォルダ",
+          "メガクラスチップ上限+2枚"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part1",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-019",
+        "version": 4,
+        "name": "バスター攻撃力10",
+        "capacity_mb": null,
+        "address": "0A",
+        "parameters": [],
+        "abilities": [
+          "バスター攻撃力10",
+          "バスターの攻撃力が10になる"
+        ],
+        "traits": [
+          "バスター攻撃力10",
+          "バスターの攻撃力が10になる"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part1",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-020",
+        "version": 4,
+        "name": "チャージ武器を変更",
+        "capacity_mb": null,
+        "address": "0E",
+        "parameters": [],
+        "abilities": [
+          "チャージ武器を変更",
+          "B溜め撃ち：ガッツマシンガン"
+        ],
+        "traits": [
+          "チャージ武器を変更",
+          "B溜め撃ち：ガッツマシンガン"
+        ],
+        "charge_shot": "Bためガッツマシンガン",
+        "banned": false,
+        "category": "Part1",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-021",
+        "version": 4,
+        "name": "チャージ武器を変更",
+        "capacity_mb": null,
+        "address": "0E",
+        "parameters": [],
+        "abilities": [
+          "チャージ武器を変更",
+          "B溜め撃ち：キャノン"
+        ],
+        "traits": [
+          "チャージ武器を変更",
+          "B溜め撃ち：キャノン"
+        ],
+        "charge_shot": "Bためキャノン",
+        "banned": false,
+        "category": "Part1",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-022",
+        "version": 4,
+        "name": "チャージ武器を変更",
+        "capacity_mb": null,
+        "address": "0E",
+        "parameters": [],
+        "abilities": [
+          "チャージ武器を変更",
+          "B溜め撃ち：ミニボム"
+        ],
+        "traits": [
+          "チャージ武器を変更",
+          "B溜め撃ち：ミニボム"
+        ],
+        "charge_shot": "Bためミニボム",
+        "banned": false,
+        "category": "Part1",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-023",
+        "version": 4,
+        "name": "チャージ武器を変更",
+        "capacity_mb": null,
+        "address": "0E",
+        "parameters": [],
+        "abilities": [
+          "チャージ武器を変更",
+          "B溜め撃ち：ヒートショット"
+        ],
+        "traits": [
+          "チャージ武器を変更",
+          "B溜め撃ち：ヒートショット"
+        ],
+        "charge_shot": "Bためヒートショット",
+        "banned": false,
+        "category": "Part1",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-024",
+        "version": 4,
+        "name": "チャージ武器を変更",
+        "capacity_mb": null,
+        "address": "0E",
+        "parameters": [],
+        "abilities": [
+          "チャージ武器を変更",
+          "B溜め撃ち：バブルショット"
+        ],
+        "traits": [
+          "チャージ武器を変更",
+          "B溜め撃ち：バブルショット"
+        ],
+        "charge_shot": "Bためバブルショット",
+        "banned": false,
+        "category": "Part1",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-025",
+        "version": 4,
+        "name": "チャージ武器を変更",
+        "capacity_mb": null,
+        "address": "0E",
+        "parameters": [],
+        "abilities": [
+          "チャージ武器を変更",
+          "B溜め撃ち：サンダーボール1"
+        ],
+        "traits": [
+          "チャージ武器を変更",
+          "B溜め撃ち：サンダーボール1"
+        ],
+        "charge_shot": "Bためサンダーボール1",
+        "banned": false,
+        "category": "Part1",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-026",
+        "version": 4,
+        "name": "チャージ武器を変更",
+        "capacity_mb": null,
+        "address": "0E",
+        "parameters": [],
+        "abilities": [
+          "チャージ武器を変更",
+          "B溜め撃ち：ソード"
+        ],
+        "traits": [
+          "チャージ武器を変更",
+          "B溜め撃ち：ソード"
+        ],
+        "charge_shot": "Bためソード",
+        "banned": false,
+        "category": "Part1",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-027",
+        "version": 4,
+        "name": "チャージ武器を変更",
+        "capacity_mb": null,
+        "address": "0E",
+        "parameters": [],
+        "abilities": [
+          "チャージ武器を変更",
+          "B溜め撃ち：スプレッドガン"
+        ],
+        "traits": [
+          "チャージ武器を変更",
+          "B溜め撃ち：スプレッドガン"
+        ],
+        "charge_shot": "Bためスプレッドガン",
+        "banned": false,
+        "category": "Part1",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-028",
+        "version": 4,
+        "name": "PET画面カラー変更",
+        "capacity_mb": null,
+        "address": "0F",
+        "parameters": [],
+        "abilities": [
+          "PET画面カラー変更",
+          "PET画面のカラー変更(青)"
+        ],
+        "traits": [
+          "PET画面カラー変更",
+          "PET画面のカラー変更(青)"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part1",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-029",
+        "version": 4,
+        "name": "PET画面カラー変更",
+        "capacity_mb": null,
+        "address": "0F",
+        "parameters": [],
+        "abilities": [
+          "PET画面カラー変更",
+          "PET画面のカラー変更(赤)"
+        ],
+        "traits": [
+          "PET画面カラー変更",
+          "PET画面のカラー変更(赤)"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part1",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-030",
+        "version": 4,
+        "name": "PET画面カラー変更",
+        "capacity_mb": null,
+        "address": "0F",
+        "parameters": [],
+        "abilities": [
+          "PET画面カラー変更",
+          "PET画面のカラー変更(緑)"
+        ],
+        "traits": [
+          "PET画面カラー変更",
+          "PET画面のカラー変更(緑)"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part1",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-031",
+        "version": 4,
+        "name": "マックスHPを強化",
+        "capacity_mb": null,
+        "address": "0B",
+        "parameters": [
+          "HP + 350"
+        ],
+        "abilities": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 350"
+        ],
+        "traits": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 350"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part2",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-032",
+        "version": 4,
+        "name": "マックスHPを強化",
+        "capacity_mb": null,
+        "address": "0C",
+        "parameters": [
+          "HP + 350"
+        ],
+        "abilities": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 350"
+        ],
+        "traits": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 350"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part2",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-033",
+        "version": 4,
+        "name": "マックスHPを強化",
+        "capacity_mb": null,
+        "address": "0A",
+        "parameters": [
+          "HP + 400"
+        ],
+        "abilities": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 400"
+        ],
+        "traits": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 400"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part2",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-034",
+        "version": 4,
+        "name": "マックスHPを強化",
+        "capacity_mb": null,
+        "address": "0B",
+        "parameters": [
+          "HP + 400"
+        ],
+        "abilities": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 400"
+        ],
+        "traits": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 400"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part2",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-035",
+        "version": 4,
+        "name": "マックスHPを強化",
+        "capacity_mb": null,
+        "address": "0B",
+        "parameters": [
+          "HP + 450"
+        ],
+        "abilities": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 450"
+        ],
+        "traits": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 450"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part2",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-036",
+        "version": 4,
+        "name": "マックスHPを強化",
+        "capacity_mb": null,
+        "address": "0C",
+        "parameters": [
+          "HP + 450"
+        ],
+        "abilities": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 450"
+        ],
+        "traits": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 450"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part2",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-037",
+        "version": 4,
+        "name": "マックスHPを強化",
+        "capacity_mb": null,
+        "address": "0E",
+        "parameters": [
+          "HP + 500"
+        ],
+        "abilities": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 500"
+        ],
+        "traits": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 500"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part2",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-038",
+        "version": 4,
+        "name": "マックスHPを強化",
+        "capacity_mb": null,
+        "address": "0A",
+        "parameters": [
+          "HP + 500"
+        ],
+        "abilities": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 500"
+        ],
+        "traits": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 500"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part2",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-039",
+        "version": 4,
+        "name": "B+左で技発動",
+        "capacity_mb": null,
+        "address": "0D",
+        "parameters": [],
+        "abilities": [
+          "B+左で技発動",
+          "エアシュート"
+        ],
+        "traits": [
+          "B+左で技発動",
+          "エアシュート"
+        ],
+        "charge_shot": null,
+        "banned": true,
+        "category": "Part2",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-040",
+        "version": 4,
+        "name": "B+左で技発動",
+        "capacity_mb": null,
+        "address": "0D",
+        "parameters": [],
+        "abilities": [
+          "B+左で技発動",
+          "トラップ"
+        ],
+        "traits": [
+          "B+左で技発動",
+          "トラップ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part2",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-041",
+        "version": 4,
+        "name": "B+左で技発動",
+        "capacity_mb": null,
+        "address": "0D",
+        "parameters": [],
+        "abilities": [
+          "B+左で技発動",
+          "バグボム"
+        ],
+        "traits": [
+          "B+左で技発動",
+          "バグボム"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part2",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-042",
+        "version": 4,
+        "name": "B+左で技発動",
+        "capacity_mb": null,
+        "address": "0D",
+        "parameters": [],
+        "abilities": [
+          "B+左で技発動",
+          "クラックアウト"
+        ],
+        "traits": [
+          "B+左で技発動",
+          "クラックアウト"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part2",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-043",
+        "version": 4,
+        "name": "バスターを改造",
+        "capacity_mb": null,
+        "address": "0A",
+        "parameters": [],
+        "abilities": [
+          "バスターを改造",
+          "クラックアウト効果追加"
+        ],
+        "traits": [
+          "バスターを改造",
+          "クラックアウト効果追加"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part2",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-044",
+        "version": 4,
+        "name": "バスターを改造",
+        "capacity_mb": null,
+        "address": "0A",
+        "parameters": [],
+        "abilities": [
+          "バスターを改造",
+          "ポイズン効果追加"
+        ],
+        "traits": [
+          "バスターを改造",
+          "ポイズン効果追加"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part2",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-045",
+        "version": 4,
+        "name": "デフォルトフルシンクロ",
+        "capacity_mb": null,
+        "address": "0C",
+        "parameters": [],
+        "abilities": [
+          "デフォルトフルシンクロ",
+          "バトル開始時、フルシンクロ状態"
+        ],
+        "traits": [
+          "デフォルトフルシンクロ",
+          "バトル開始時、フルシンクロ状態"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part2",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-046",
+        "version": 4,
+        "name": "ファーストバリア",
+        "capacity_mb": null,
+        "address": "0C",
+        "parameters": [],
+        "abilities": [
+          "ファーストバリア",
+          "バトル開始時、バリア200展開"
+        ],
+        "traits": [
+          "ファーストバリア",
+          "バトル開始時、バリア200展開"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part2",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-047",
+        "version": 4,
+        "name": "ウエポンチェンジ",
+        "capacity_mb": null,
+        "address": "0A",
+        "parameters": [],
+        "abilities": [
+          "ウエポンチェンジ",
+          "バスター：メットガード1"
+        ],
+        "traits": [
+          "ウエポンチェンジ",
+          "バスター：メットガード1"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part2",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-048",
+        "version": 4,
+        "name": "ウエポンチェンジ",
+        "capacity_mb": null,
+        "address": "0A",
+        "parameters": [],
+        "abilities": [
+          "ウエポンチェンジ",
+          "バスター：クラックアウト"
+        ],
+        "traits": [
+          "ウエポンチェンジ",
+          "バスター：クラックアウト"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part2",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-049",
+        "version": 4,
+        "name": "バスター攻撃力15",
+        "capacity_mb": null,
+        "address": "0A",
+        "parameters": [],
+        "abilities": [
+          "バスター攻撃力15",
+          "バスターの攻撃力が15になる"
+        ],
+        "traits": [
+          "バスター攻撃力15",
+          "バスターの攻撃力が15になる"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part2",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-050",
+        "version": 4,
+        "name": "ギガフォルダ",
+        "capacity_mb": null,
+        "address": "0B",
+        "parameters": [],
+        "abilities": [
+          "ギガフォルダ",
+          "ギガクラスチップ上限+1枚"
+        ],
+        "traits": [
+          "ギガフォルダ",
+          "ギガクラスチップ上限+1枚"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part2",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-051",
+        "version": 4,
+        "name": "チャージ武器を変更",
+        "capacity_mb": null,
+        "address": "0E",
+        "parameters": [],
+        "abilities": [
+          "チャージ武器を変更",
+          "B溜め撃ち：コピーダメージ"
+        ],
+        "traits": [
+          "チャージ武器を変更",
+          "B溜め撃ち：コピーダメージ"
+        ],
+        "charge_shot": "Bためコピーダメージ",
+        "banned": false,
+        "category": "Part2",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-052",
+        "version": 4,
+        "name": "チャージ武器を変更",
+        "capacity_mb": null,
+        "address": "0E",
+        "parameters": [],
+        "abilities": [
+          "チャージ武器を変更",
+          "B溜め撃ち：ワイドショット1"
+        ],
+        "traits": [
+          "チャージ武器を変更",
+          "B溜め撃ち：ワイドショット1"
+        ],
+        "charge_shot": "Bためワイドショット1",
+        "banned": false,
+        "category": "Part2",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-053",
+        "version": 4,
+        "name": "チャージ武器を変更",
+        "capacity_mb": null,
+        "address": "0E",
+        "parameters": [],
+        "abilities": [
+          "チャージ武器を変更",
+          "B溜め撃ち：ブリザード"
+        ],
+        "traits": [
+          "チャージ武器を変更",
+          "B溜め撃ち：ブリザード"
+        ],
+        "charge_shot": "Bためブリザード",
+        "banned": false,
+        "category": "Part2",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-054",
+        "version": 4,
+        "name": "チャージ武器を変更",
+        "capacity_mb": null,
+        "address": "0E",
+        "parameters": [],
+        "abilities": [
+          "チャージ武器を変更",
+          "B溜め撃ち：ヒートブレス"
+        ],
+        "traits": [
+          "チャージ武器を変更",
+          "B溜め撃ち：ヒートブレス"
+        ],
+        "charge_shot": "Bためヒートブレス",
+        "banned": false,
+        "category": "Part2",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-055",
+        "version": 4,
+        "name": "チャージ武器を変更",
+        "capacity_mb": null,
+        "address": "0E",
+        "parameters": [],
+        "abilities": [
+          "チャージ武器を変更",
+          "B溜め撃ち：エレキショック"
+        ],
+        "traits": [
+          "チャージ武器を変更",
+          "B溜め撃ち：エレキショック"
+        ],
+        "charge_shot": "Bためエレキショック",
+        "banned": false,
+        "category": "Part2",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-056",
+        "version": 4,
+        "name": "チャージ武器を変更",
+        "capacity_mb": null,
+        "address": "0E",
+        "parameters": [],
+        "abilities": [
+          "チャージ武器を変更",
+          "B溜め撃ち：ウッディパウダー"
+        ],
+        "traits": [
+          "チャージ武器を変更",
+          "B溜め撃ち：ウッディパウダー"
+        ],
+        "charge_shot": "Bためウッディパウダー",
+        "banned": false,
+        "category": "Part2",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-057",
+        "version": 4,
+        "name": "チャージ武器を変更",
+        "capacity_mb": null,
+        "address": "0E",
+        "parameters": [],
+        "abilities": [
+          "チャージ武器を変更",
+          "B溜め撃ち：パネルリターン"
+        ],
+        "traits": [
+          "チャージ武器を変更",
+          "B溜め撃ち：パネルリターン"
+        ],
+        "charge_shot": "Bためパネルリターン",
+        "banned": false,
+        "category": "Part2",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-058",
+        "version": 4,
+        "name": "チャージ武器を変更",
+        "capacity_mb": null,
+        "address": "0E",
+        "parameters": [],
+        "abilities": [
+          "チャージ武器を変更",
+          "B溜め撃ち：ワイドソード"
+        ],
+        "traits": [
+          "チャージ武器を変更",
+          "B溜め撃ち：ワイドソード"
+        ],
+        "charge_shot": "Bためワイドソード",
+        "banned": false,
+        "category": "Part2",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-059",
+        "version": 4,
+        "name": "ロックマンカラー変更",
+        "capacity_mb": null,
+        "address": "0C",
+        "parameters": [],
+        "abilities": [
+          "ロックマンカラー変更",
+          "ロックマンの色が変化(赤)"
+        ],
+        "traits": [
+          "ロックマンカラー変更",
+          "ロックマンの色が変化(赤)"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part2",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-060",
+        "version": 4,
+        "name": "ロックマンカラー変更",
+        "capacity_mb": null,
+        "address": "0C",
+        "parameters": [],
+        "abilities": [
+          "ロックマンカラー変更",
+          "ロックマンの色が変化(黄)"
+        ],
+        "traits": [
+          "ロックマンカラー変更",
+          "ロックマンの色が変化(黄)"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part2",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-061",
+        "version": 4,
+        "name": "マックスHPを強化",
+        "capacity_mb": null,
+        "address": "0B",
+        "parameters": [
+          "HP + 550"
+        ],
+        "abilities": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 550"
+        ],
+        "traits": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 550"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part3",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-062",
+        "version": 4,
+        "name": "マックスHPを強化",
+        "capacity_mb": null,
+        "address": "0D",
+        "parameters": [
+          "HP + 550"
+        ],
+        "abilities": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 550"
+        ],
+        "traits": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 550"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part3",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-063",
+        "version": 4,
+        "name": "マックスHPを強化",
+        "capacity_mb": null,
+        "address": "0C",
+        "parameters": [
+          "HP + 600"
+        ],
+        "abilities": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 600"
+        ],
+        "traits": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 600"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part3",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-064",
+        "version": 4,
+        "name": "マックスHPを強化",
+        "capacity_mb": null,
+        "address": "0A",
+        "parameters": [
+          "HP + 600"
+        ],
+        "abilities": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 600"
+        ],
+        "traits": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 600"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part3",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-065",
+        "version": 4,
+        "name": "マックスHPを強化",
+        "capacity_mb": null,
+        "address": "0E",
+        "parameters": [
+          "HP + 650"
+        ],
+        "abilities": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 650"
+        ],
+        "traits": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 650"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part3",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-066",
+        "version": 4,
+        "name": "マックスHPを強化",
+        "capacity_mb": null,
+        "address": "0B",
+        "parameters": [
+          "HP + 650"
+        ],
+        "abilities": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 650"
+        ],
+        "traits": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 650"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part3",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-067",
+        "version": 4,
+        "name": "マックスHPを強化",
+        "capacity_mb": null,
+        "address": "0A",
+        "parameters": [
+          "HP + 700"
+        ],
+        "abilities": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 700"
+        ],
+        "traits": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 700"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part3",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-068",
+        "version": 4,
+        "name": "B+左で技発動",
+        "capacity_mb": null,
+        "address": "0D",
+        "parameters": [],
+        "abilities": [
+          "B+左で技発動",
+          "メガエナジーボム"
+        ],
+        "traits": [
+          "B+左で技発動",
+          "メガエナジーボム"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part3",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-069",
+        "version": 4,
+        "name": "B+左で技発動",
+        "capacity_mb": null,
+        "address": "0D",
+        "parameters": [],
+        "abilities": [
+          "B+左で技発動",
+          "リカバリー10"
+        ],
+        "traits": [
+          "B+左で技発動",
+          "リカバリー10"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part3",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-070",
+        "version": 4,
+        "name": "B+左で技発動",
+        "capacity_mb": null,
+        "address": "0D",
+        "parameters": [],
+        "abilities": [
+          "B+左で技発動",
+          "パネルリターン"
+        ],
+        "traits": [
+          "B+左で技発動",
+          "パネルリターン"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part3",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-071",
+        "version": 4,
+        "name": "B+左で技発動",
+        "capacity_mb": null,
+        "address": "0D",
+        "parameters": [],
+        "abilities": [
+          "B+左で技発動",
+          "スーパーキタカゼ"
+        ],
+        "traits": [
+          "B+左で技発動",
+          "スーパーキタカゼ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part3",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-072",
+        "version": 4,
+        "name": "B+左で技発動",
+        "capacity_mb": null,
+        "address": "0D",
+        "parameters": [],
+        "abilities": [
+          "B+左で技発動",
+          "バンブーランス"
+        ],
+        "traits": [
+          "B+左で技発動",
+          "バンブーランス"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part3",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-073",
+        "version": 4,
+        "name": "B+左で技発動",
+        "capacity_mb": null,
+        "address": "0D",
+        "parameters": [],
+        "abilities": [
+          "B+左で技発動",
+          "ダブルクラック"
+        ],
+        "traits": [
+          "B+左で技発動",
+          "ダブルクラック"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part3",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-074",
+        "version": 4,
+        "name": "トリプルサポーター1／2",
+        "capacity_mb": null,
+        "address": "0B",
+        "parameters": [],
+        "abilities": [
+          "トリプルサポーター1／2",
+          "ラッシュ／ビート／タンゴサポート(2枚で適用)"
+        ],
+        "traits": [
+          "トリプルサポーター1／2",
+          "ラッシュ／ビート／タンゴサポート(2枚で適用)"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part3",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-075",
+        "version": 4,
+        "name": "トリプルサポーター1／2",
+        "capacity_mb": null,
+        "address": "0C",
+        "parameters": [],
+        "abilities": [
+          "トリプルサポーター1／2",
+          "ラッシュ／ビート／タンゴサポート(2枚で適用)"
+        ],
+        "traits": [
+          "トリプルサポーター1／2",
+          "ラッシュ／ビート／タンゴサポート(2枚で適用)"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part3",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-076",
+        "version": 4,
+        "name": "オールガード1／2",
+        "capacity_mb": null,
+        "address": "0C",
+        "parameters": [],
+        "abilities": [
+          "オールガード1／2",
+          "常にガード状態になる(2枚で適用)"
+        ],
+        "traits": [
+          "オールガード1／2",
+          "常にガード状態になる(2枚で適用)"
+        ],
+        "charge_shot": null,
+        "banned": true,
+        "category": "Part3",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-077",
+        "version": 4,
+        "name": "オールガード1／2",
+        "capacity_mb": null,
+        "address": "0D",
+        "parameters": [],
+        "abilities": [
+          "オールガード1／2",
+          "常にガード状態になる(2枚で適用)"
+        ],
+        "traits": [
+          "オールガード1／2",
+          "常にガード状態になる(2枚で適用)"
+        ],
+        "charge_shot": null,
+        "banned": true,
+        "category": "Part3",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-078",
+        "version": 4,
+        "name": "ファーストバリア",
+        "capacity_mb": null,
+        "address": "0C",
+        "parameters": [],
+        "abilities": [
+          "ファーストバリア",
+          "バトル開始時、ドリームオーラ展開"
+        ],
+        "traits": [
+          "ファーストバリア",
+          "バトル開始時、ドリームオーラ展開"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part3",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-079",
+        "version": 4,
+        "name": "チャージ武器を変更",
+        "capacity_mb": null,
+        "address": "0E",
+        "parameters": [],
+        "abilities": [
+          "チャージ武器を変更",
+          "B溜め撃ち：ダークホール"
+        ],
+        "traits": [
+          "チャージ武器を変更",
+          "B溜め撃ち：ダークホール"
+        ],
+        "charge_shot": "Bためダークホール",
+        "banned": false,
+        "category": "Part3",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-080",
+        "version": 4,
+        "name": "チャージ武器を変更",
+        "capacity_mb": null,
+        "address": "0E",
+        "parameters": [],
+        "abilities": [
+          "チャージ武器を変更",
+          "B溜め撃ち：ワイドショット2"
+        ],
+        "traits": [
+          "チャージ武器を変更",
+          "B溜め撃ち：ワイドショット2"
+        ],
+        "charge_shot": "Bためワイドショット2",
+        "banned": false,
+        "category": "Part3",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-081",
+        "version": 4,
+        "name": "チャージ武器を変更",
+        "capacity_mb": null,
+        "address": "0E",
+        "parameters": [],
+        "abilities": [
+          "チャージ武器を変更",
+          "B溜め撃ち：ラビリング"
+        ],
+        "traits": [
+          "チャージ武器を変更",
+          "B溜め撃ち：ラビリング"
+        ],
+        "charge_shot": "Bためラビリング",
+        "banned": false,
+        "category": "Part3",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-082",
+        "version": 4,
+        "name": "チャージ武器を変更",
+        "capacity_mb": null,
+        "address": "0E",
+        "parameters": [],
+        "abilities": [
+          "チャージ武器を変更",
+          "B溜め撃ち：サンドリング"
+        ],
+        "traits": [
+          "チャージ武器を変更",
+          "B溜め撃ち：サンドリング"
+        ],
+        "charge_shot": "Bためサンドリング",
+        "banned": false,
+        "category": "Part3",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-083",
+        "version": 4,
+        "name": "チャージ武器を変更",
+        "capacity_mb": null,
+        "address": "0E",
+        "parameters": [],
+        "abilities": [
+          "チャージ武器を変更",
+          "B溜め撃ち：エナジーボム"
+        ],
+        "traits": [
+          "チャージ武器を変更",
+          "B溜め撃ち：エナジーボム"
+        ],
+        "charge_shot": "Bためエナジーボム",
+        "banned": false,
+        "category": "Part3",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-084",
+        "version": 4,
+        "name": "チャージ武器を変更",
+        "capacity_mb": null,
+        "address": "0E",
+        "parameters": [],
+        "abilities": [
+          "チャージ武器を変更",
+          "B溜め撃ち：サンダーボール2"
+        ],
+        "traits": [
+          "チャージ武器を変更",
+          "B溜め撃ち：サンダーボール2"
+        ],
+        "charge_shot": "Bためサンダーボール2",
+        "banned": false,
+        "category": "Part3",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-085",
+        "version": 4,
+        "name": "チャージ武器を変更",
+        "capacity_mb": null,
+        "address": "0E",
+        "parameters": [],
+        "abilities": [
+          "チャージ武器を変更",
+          "B溜め撃ち：リペアー"
+        ],
+        "traits": [
+          "チャージ武器を変更",
+          "B溜め撃ち：リペアー"
+        ],
+        "charge_shot": "Bためリペアー",
+        "banned": false,
+        "category": "Part3",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-086",
+        "version": 4,
+        "name": "チャージ武器を変更",
+        "capacity_mb": null,
+        "address": "0E",
+        "parameters": [],
+        "abilities": [
+          "チャージ武器を変更",
+          "B溜め撃ち：トリプルクラック"
+        ],
+        "traits": [
+          "チャージ武器を変更",
+          "B溜め撃ち：トリプルクラック"
+        ],
+        "charge_shot": "Bためトリプルクラック",
+        "banned": false,
+        "category": "Part3",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-087",
+        "version": 4,
+        "name": "チャージ武器を変更",
+        "capacity_mb": null,
+        "address": "0E",
+        "parameters": [],
+        "abilities": [
+          "チャージ武器を変更",
+          "B溜め撃ち：ロングソード"
+        ],
+        "traits": [
+          "チャージ武器を変更",
+          "B溜め撃ち：ロングソード"
+        ],
+        "charge_shot": "Bためロングソード",
+        "banned": false,
+        "category": "Part3",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-088",
+        "version": 4,
+        "name": "PET画面カラー変更",
+        "capacity_mb": null,
+        "address": "0F",
+        "parameters": [],
+        "abilities": [
+          "PET画面カラー変更",
+          "PET画面のカラー変更(黒)"
+        ],
+        "traits": [
+          "PET画面カラー変更",
+          "PET画面のカラー変更(黒)"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part3",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-089",
+        "version": 4,
+        "name": "ロックマンカラー変更",
+        "capacity_mb": null,
+        "address": "0C",
+        "parameters": [],
+        "abilities": [
+          "ロックマンカラー変更",
+          "ロックマンの色が変化(青)"
+        ],
+        "traits": [
+          "ロックマンカラー変更",
+          "ロックマンの色が変化(青)"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part3",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-090",
+        "version": 4,
+        "name": "ロックマンカラー変更",
+        "capacity_mb": null,
+        "address": "0C",
+        "parameters": [],
+        "abilities": [
+          "ロックマンカラー変更",
+          "ロックマンの色が変化(緑)"
+        ],
+        "traits": [
+          "ロックマンカラー変更",
+          "ロックマンの色が変化(緑)"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part3",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-091",
+        "version": 4,
+        "name": "マックスHPを強化",
+        "capacity_mb": null,
+        "address": "0B",
+        "parameters": [
+          "HP + 700"
+        ],
+        "abilities": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 700"
+        ],
+        "traits": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 700"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part4",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-092",
+        "version": 4,
+        "name": "マックスHPを強化",
+        "capacity_mb": null,
+        "address": "0A",
+        "parameters": [
+          "HP + 750"
+        ],
+        "abilities": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 750"
+        ],
+        "traits": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 750"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part4",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-093",
+        "version": 4,
+        "name": "マックスHPを強化",
+        "capacity_mb": null,
+        "address": "0B",
+        "parameters": [
+          "HP + 750"
+        ],
+        "abilities": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 750"
+        ],
+        "traits": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 750"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part4",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-094",
+        "version": 4,
+        "name": "マックスHPを強化",
+        "capacity_mb": null,
+        "address": "0A",
+        "parameters": [
+          "HP + 800"
+        ],
+        "abilities": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 800"
+        ],
+        "traits": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 800"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part4",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-095",
+        "version": 4,
+        "name": "マックスHPを強化",
+        "capacity_mb": null,
+        "address": "0B",
+        "parameters": [
+          "HP + 800"
+        ],
+        "abilities": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 800"
+        ],
+        "traits": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 800"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part4",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-096",
+        "version": 4,
+        "name": "マックスHPを強化",
+        "capacity_mb": null,
+        "address": "0A",
+        "parameters": [
+          "HP + 850"
+        ],
+        "abilities": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 850"
+        ],
+        "traits": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 850"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part4",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-097",
+        "version": 4,
+        "name": "マックスHPを強化",
+        "capacity_mb": null,
+        "address": "0B",
+        "parameters": [
+          "HP + 850"
+        ],
+        "abilities": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 850"
+        ],
+        "traits": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 850"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part4",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-098",
+        "version": 4,
+        "name": "マックスHPを強化",
+        "capacity_mb": null,
+        "address": "0E",
+        "parameters": [
+          "HP + 900"
+        ],
+        "abilities": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 900"
+        ],
+        "traits": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 900"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part4",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-099",
+        "version": 4,
+        "name": "マックスHPを強化",
+        "capacity_mb": null,
+        "address": "0B",
+        "parameters": [
+          "HP + 900"
+        ],
+        "abilities": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 900"
+        ],
+        "traits": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 900"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part4",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-100",
+        "version": 4,
+        "name": "マックスHPを強化",
+        "capacity_mb": null,
+        "address": "0B",
+        "parameters": [
+          "HP + 950"
+        ],
+        "abilities": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 950"
+        ],
+        "traits": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 950"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part4",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-101",
+        "version": 4,
+        "name": "マックスHPを強化",
+        "capacity_mb": null,
+        "address": "0E",
+        "parameters": [
+          "HP + 1000"
+        ],
+        "abilities": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 1000"
+        ],
+        "traits": [
+          "マックスHPを強化",
+          "最大HP強化",
+          "HP + 1000"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part4",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-102",
+        "version": 4,
+        "name": "バスターを改造",
+        "capacity_mb": null,
+        "address": "0A",
+        "parameters": [],
+        "abilities": [
+          "バスターを改造",
+          "アイスパネル効果追加"
+        ],
+        "traits": [
+          "バスターを改造",
+          "アイスパネル効果追加"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part4",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-103",
+        "version": 4,
+        "name": "チャージフルカスタム1／2",
+        "capacity_mb": null,
+        "address": "0D",
+        "parameters": [],
+        "abilities": [
+          "チャージフルカスタム1／2",
+          "B溜め撃ち：フルカスタム(2枚で適用)"
+        ],
+        "traits": [
+          "チャージフルカスタム1／2",
+          "B溜め撃ち：フルカスタム(2枚で適用)"
+        ],
+        "charge_shot": "Bためフルカスタム(2枚で適用)",
+        "banned": true,
+        "category": "Part4",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-104",
+        "version": 4,
+        "name": "チャージフルカスタム1／2",
+        "capacity_mb": null,
+        "address": "0E",
+        "parameters": [],
+        "abilities": [
+          "チャージフルカスタム1／2",
+          "B溜め撃ち：フルカスタム(2枚で適用)"
+        ],
+        "traits": [
+          "チャージフルカスタム1／2",
+          "B溜め撃ち：フルカスタム(2枚で適用)"
+        ],
+        "charge_shot": "Bためフルカスタム(2枚で適用)",
+        "banned": true,
+        "category": "Part4",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-105",
+        "version": 4,
+        "name": "パネルチェンジ",
+        "capacity_mb": null,
+        "address": "0D",
+        "parameters": [],
+        "abilities": [
+          "パネルチェンジ",
+          "移動後、ホーリーパネルに変化"
+        ],
+        "traits": [
+          "パネルチェンジ",
+          "移動後、ホーリーパネルに変化"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part4",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-106",
+        "version": 4,
+        "name": "ウエポンチェンジ",
+        "capacity_mb": null,
+        "address": "0A",
+        "parameters": [],
+        "abilities": [
+          "ウエポンチェンジ",
+          "バスター：リフレクト"
+        ],
+        "traits": [
+          "ウエポンチェンジ",
+          "バスター：リフレクト"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part4",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-107",
+        "version": 4,
+        "name": "ウエポンチェンジ",
+        "capacity_mb": null,
+        "address": "0A",
+        "parameters": [],
+        "abilities": [
+          "ウエポンチェンジ",
+          "バスター：フラワー"
+        ],
+        "traits": [
+          "ウエポンチェンジ",
+          "バスター：フラワー"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part4",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-108",
+        "version": 4,
+        "name": "ウエポンチェンジ",
+        "capacity_mb": null,
+        "address": "0A",
+        "parameters": [],
+        "abilities": [
+          "ウエポンチェンジ",
+          "バスター：水鉄砲"
+        ],
+        "traits": [
+          "ウエポンチェンジ",
+          "バスター：水鉄砲"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part4",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-109",
+        "version": 4,
+        "name": "メガフォルダ",
+        "capacity_mb": null,
+        "address": "0C",
+        "parameters": [],
+        "abilities": [
+          "メガフォルダ",
+          "メガクラスチップ上限+3枚"
+        ],
+        "traits": [
+          "メガフォルダ",
+          "メガクラスチップ上限+3枚"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part4",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-110",
+        "version": 4,
+        "name": "カスタム",
+        "capacity_mb": null,
+        "address": "0D",
+        "parameters": [],
+        "abilities": [
+          "カスタム",
+          "カスタム画面のチップが+3枚"
+        ],
+        "traits": [
+          "カスタム",
+          "カスタム画面のチップが+3枚"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part4",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-111",
+        "version": 4,
+        "name": "ギガフォルダ",
+        "capacity_mb": null,
+        "address": "0A",
+        "parameters": [],
+        "abilities": [
+          "ギガフォルダ",
+          "ギガクラスチップ上限+1枚"
+        ],
+        "traits": [
+          "ギガフォルダ",
+          "ギガクラスチップ上限+1枚"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part4",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-112",
+        "version": 4,
+        "name": "B+左で技発動",
+        "capacity_mb": null,
+        "address": "0D",
+        "parameters": [],
+        "abilities": [
+          "B+左で技発動",
+          "トリプルクラック"
+        ],
+        "traits": [
+          "B+左で技発動",
+          "トリプルクラック"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "Part4",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-113",
+        "version": 4,
+        "name": "チャージ武器を変更",
+        "capacity_mb": null,
+        "address": "0E",
+        "parameters": [],
+        "abilities": [
+          "チャージ武器を変更",
+          "B溜め撃ち：ワイドショット3"
+        ],
+        "traits": [
+          "チャージ武器を変更",
+          "B溜め撃ち：ワイドショット3"
+        ],
+        "charge_shot": "Bためワイドショット3",
+        "banned": false,
+        "category": "Part4",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-114",
+        "version": 4,
+        "name": "チャージ武器を変更",
+        "capacity_mb": null,
+        "address": "0E",
+        "parameters": [],
+        "abilities": [
+          "チャージ武器を変更",
+          "B溜め撃ち：サンダーボール3"
+        ],
+        "traits": [
+          "チャージ武器を変更",
+          "B溜め撃ち：サンダーボール3"
+        ],
+        "charge_shot": "Bためサンダーボール3",
+        "banned": false,
+        "category": "Part4",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-115",
+        "version": 4,
+        "name": "チャージ武器を変更",
+        "capacity_mb": null,
+        "address": "0E",
+        "parameters": [],
+        "abilities": [
+          "チャージ武器を変更",
+          "B溜め撃ち：フウジンラケット"
+        ],
+        "traits": [
+          "チャージ武器を変更",
+          "B溜め撃ち：フウジンラケット"
+        ],
+        "charge_shot": "Bためフウジンラケット",
+        "banned": false,
+        "category": "Part4",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-116",
+        "version": 4,
+        "name": "チャージ武器を変更",
+        "capacity_mb": null,
+        "address": "0E",
+        "parameters": [],
+        "abilities": [
+          "チャージ武器を変更",
+          "B溜め撃ち：メガエナジーボム"
+        ],
+        "traits": [
+          "チャージ武器を変更",
+          "B溜め撃ち：メガエナジーボム"
+        ],
+        "charge_shot": "Bためメガエナジーボム",
+        "banned": false,
+        "category": "Part4",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-117",
+        "version": 4,
+        "name": "チャージ武器を変更",
+        "capacity_mb": null,
+        "address": "0E",
+        "parameters": [],
+        "abilities": [
+          "チャージ武器を変更",
+          "B溜め撃ち：ホウガン"
+        ],
+        "traits": [
+          "チャージ武器を変更",
+          "B溜め撃ち：ホウガン"
+        ],
+        "charge_shot": "Bためホウガン",
+        "banned": false,
+        "category": "Part4",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-118",
+        "version": 4,
+        "name": "チャージ武器を変更",
+        "capacity_mb": null,
+        "address": "0E",
+        "parameters": [],
+        "abilities": [
+          "チャージ武器を変更",
+          "B溜め撃ち：バグボム"
+        ],
+        "traits": [
+          "チャージ武器を変更",
+          "B溜め撃ち：バグボム"
+        ],
+        "charge_shot": "Bためバグボム",
+        "banned": false,
+        "category": "Part4",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-119",
+        "version": 4,
+        "name": "チャージ武器を変更",
+        "capacity_mb": null,
+        "address": "0E",
+        "parameters": [],
+        "abilities": [
+          "チャージ武器を変更",
+          "B溜め撃ち：ワイドブレード"
+        ],
+        "traits": [
+          "チャージ武器を変更",
+          "B溜め撃ち：ワイドブレード"
+        ],
+        "charge_shot": "Bためワイドブレード",
+        "banned": false,
+        "category": "Part4",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-120",
+        "version": 4,
+        "name": "チャージ武器を変更",
+        "capacity_mb": null,
+        "address": "0E",
+        "parameters": [],
+        "abilities": [
+          "チャージ武器を変更",
+          "B溜め撃ち：ロングブレード"
+        ],
+        "traits": [
+          "チャージ武器を変更",
+          "B溜め撃ち：ロングブレード"
+        ],
+        "charge_shot": "Bためロングブレード",
+        "banned": false,
+        "category": "Part4",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      },
+      {
+        "id": "exe4-121",
+        "version": 4,
+        "name": "ウエポンチェンジ",
+        "capacity_mb": null,
+        "address": "0A",
+        "parameters": [],
+        "abilities": [
+          "ウエポンチェンジ",
+          "バスター：ミニボム"
+        ],
+        "traits": [
+          "ウエポンチェンジ",
+          "バスター：ミニボム"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "category": "SP",
+        "source_url": "https://warewareguide.com/rockmanexe4/kaizou-card/"
+      }
+    ],
+    "5": [
+      {
+        "id": "136-A001",
+        "version": 5,
+        "name": "メットール",
+        "capacity_mb": 7,
+        "address": null,
+        "parameters": [
+          "HP + 40"
+        ],
+        "abilities": [
+          "フロートシューズ",
+          "B + 左でメットG"
+        ],
+        "traits": [
+          "HP + 40",
+          "フロートシューズ",
+          "B + 左でメットG"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A002",
+        "version": 5,
+        "name": "ボルケルギア",
+        "capacity_mb": 12,
+        "address": null,
+        "parameters": [
+          "HP + 60",
+          "ファイアボディ",
+          "アタック + 1"
+        ],
+        "abilities": [
+          "バスターからうち"
+        ],
+        "traits": [
+          "HP + 60",
+          "ファイアボディ",
+          "アタック + 1",
+          "バスターからうち"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A003",
+        "version": 5,
+        "name": "ゴースラー",
+        "capacity_mb": 15,
+        "address": null,
+        "parameters": [
+          "HP - 80"
+        ],
+        "abilities": [
+          "フロートシューズ",
+          "Bためインビジ"
+        ],
+        "traits": [
+          "HP - 80",
+          "フロートシューズ",
+          "Bためインビジ"
+        ],
+        "charge_shot": "Bためインビジ",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A004",
+        "version": 5,
+        "name": "スウォーディン",
+        "capacity_mb": 10,
+        "address": null,
+        "parameters": [
+          "アタック - 1",
+          "ラピッド - 1",
+          "チャージ - 1"
+        ],
+        "abilities": [
+          "BためロングS"
+        ],
+        "traits": [
+          "アタック - 1",
+          "ラピッド - 1",
+          "チャージ - 1",
+          "BためロングS"
+        ],
+        "charge_shot": "BためロングS",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A005",
+        "version": 5,
+        "name": "キオルシン",
+        "capacity_mb": 18,
+        "address": null,
+        "parameters": [],
+        "abilities": [
+          "フロートシューズ",
+          "エアシューズ",
+          "いどうバグ"
+        ],
+        "traits": [
+          "フロートシューズ",
+          "エアシューズ",
+          "いどうバグ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A006",
+        "version": 5,
+        "name": "アーバルボーイ",
+        "capacity_mb": 10,
+        "address": null,
+        "parameters": [
+          "HP + 100",
+          "アクアボディ",
+          "ラピッド + 5"
+        ],
+        "abilities": [
+          "タンゴサポート",
+          "アイムフィッシュ"
+        ],
+        "traits": [
+          "HP + 100",
+          "アクアボディ",
+          "ラピッド + 5",
+          "タンゴサポート",
+          "アイムフィッシュ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A007",
+        "version": 5,
+        "name": "チュートン",
+        "capacity_mb": 10,
+        "address": null,
+        "parameters": [
+          "HP - 20%"
+        ],
+        "abilities": [
+          "クイックゲージ"
+        ],
+        "traits": [
+          "HP - 20%",
+          "クイックゲージ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A008",
+        "version": 5,
+        "name": "ビリー",
+        "capacity_mb": 5,
+        "address": null,
+        "parameters": [
+          "エレキボディ"
+        ],
+        "abilities": [
+          "アンダーシャツ",
+          "BためサンダーB"
+        ],
+        "traits": [
+          "エレキボディ",
+          "アンダーシャツ",
+          "BためサンダーB"
+        ],
+        "charge_shot": "BためサンダーB",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A009",
+        "version": 5,
+        "name": "キャンデービル",
+        "capacity_mb": 9,
+        "address": null,
+        "parameters": [
+          "ファイアボディ"
+        ],
+        "abilities": [
+          "B + 左",
+          "セルフリカバリー"
+        ],
+        "traits": [
+          "ファイアボディ",
+          "B + 左",
+          "セルフリカバリー"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A010",
+        "version": 5,
+        "name": "ダイジャン",
+        "capacity_mb": 12,
+        "address": null,
+        "parameters": [
+          "HP + 130",
+          "ウッドボディ"
+        ],
+        "abilities": [
+          "ラッシュサポート",
+          "ビートサポート",
+          "タンゴサポート"
+        ],
+        "traits": [
+          "HP + 130",
+          "ウッドボディ",
+          "ラッシュサポート",
+          "ビートサポート",
+          "タンゴサポート"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A011",
+        "version": 5,
+        "name": "チャマッシュ",
+        "capacity_mb": 15,
+        "address": null,
+        "parameters": [
+          "ウッドボディ"
+        ],
+        "abilities": [
+          "CSにこんらん",
+          "いどうバグ"
+        ],
+        "traits": [
+          "ウッドボディ",
+          "CSにこんらん",
+          "いどうバグ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A012",
+        "version": 5,
+        "name": "ガルー",
+        "capacity_mb": 6,
+        "address": null,
+        "parameters": [
+          "ファイアボディ",
+          "ラピッド - 1",
+          "チャージ - 1"
+        ],
+        "abilities": [
+          "BためヒートS"
+        ],
+        "traits": [
+          "ファイアボディ",
+          "ラピッド - 1",
+          "チャージ - 1",
+          "BためヒートS"
+        ],
+        "charge_shot": "BためヒートS",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A013",
+        "version": 5,
+        "name": "バジリコ",
+        "capacity_mb": 16,
+        "address": null,
+        "parameters": [
+          "ウッドボディ"
+        ],
+        "abilities": [
+          "Bためシールド",
+          "バトルHPバグ (Lv4)"
+        ],
+        "traits": [
+          "ウッドボディ",
+          "Bためシールド",
+          "バトルHPバグ (Lv4)"
+        ],
+        "charge_shot": "Bためシールド",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A014",
+        "version": 5,
+        "name": "ヨーヨット",
+        "capacity_mb": 17,
+        "address": null,
+        "parameters": [
+          "HP + 30"
+        ],
+        "abilities": [
+          "Bためヨーヨー",
+          "B + 左"
+        ],
+        "traits": [
+          "HP + 30",
+          "Bためヨーヨー",
+          "B + 左"
+        ],
+        "charge_shot": "Bためヨーヨー",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A015",
+        "version": 5,
+        "name": "カーズ",
+        "capacity_mb": 18,
+        "address": null,
+        "parameters": [
+          "HP - 50"
+        ],
+        "abilities": [
+          "B + 左でカースS"
+        ],
+        "traits": [
+          "HP - 50",
+          "B + 左でカースS"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A016",
+        "version": 5,
+        "name": "ヌール",
+        "capacity_mb": 13,
+        "address": null,
+        "parameters": [
+          "HP + 150",
+          "アクアボディ"
+        ],
+        "abilities": [
+          "スーパーアーマー",
+          "BためチャージS",
+          "セルフリカバリー"
+        ],
+        "traits": [
+          "HP + 150",
+          "アクアボディ",
+          "スーパーアーマー",
+          "BためチャージS",
+          "セルフリカバリー"
+        ],
+        "charge_shot": "BためチャージS",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A017",
+        "version": 5,
+        "name": "フデロー",
+        "capacity_mb": 19,
+        "address": null,
+        "parameters": [
+          "HP - 30%"
+        ],
+        "abilities": [
+          "バスターどくぬま",
+          "いどうでホーリー (1/8)"
+        ],
+        "traits": [
+          "HP - 30%",
+          "バスターどくぬま",
+          "いどうでホーリー (1/8)"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A018",
+        "version": 5,
+        "name": "ドリームビット",
+        "capacity_mb": 20,
+        "address": null,
+        "parameters": [
+          "カスタム - 1"
+        ],
+        "abilities": [
+          "Fバリア100",
+          "カスタムダメージ (200)"
+        ],
+        "traits": [
+          "カスタム - 1",
+          "Fバリア100",
+          "カスタムダメージ (200)"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A019",
+        "version": 5,
+        "name": "スーンハーク",
+        "capacity_mb": 17,
+        "address": null,
+        "parameters": [
+          "HP + 120"
+        ],
+        "abilities": [
+          "Bためスイコミ",
+          "ヘビーゲージ"
+        ],
+        "traits": [
+          "HP + 120",
+          "Bためスイコミ",
+          "ヘビーゲージ"
+        ],
+        "charge_shot": "Bためスイコミ",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A020",
+        "version": 5,
+        "name": "キラーズアイ",
+        "capacity_mb": 21,
+        "address": null,
+        "parameters": [
+          "エレキボディ"
+        ],
+        "abilities": [
+          "CSにマヒ",
+          "バトルHPバグ (Lv4)"
+        ],
+        "traits": [
+          "エレキボディ",
+          "CSにマヒ",
+          "バトルHPバグ (Lv4)"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A021",
+        "version": 5,
+        "name": "クエイカー",
+        "capacity_mb": 15,
+        "address": null,
+        "parameters": [
+          "HP + 150"
+        ],
+        "abilities": [
+          "チップリカバリー",
+          "カスタムHPバグ"
+        ],
+        "traits": [
+          "HP + 150",
+          "チップリカバリー",
+          "カスタムHPバグ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A022",
+        "version": 5,
+        "name": "ラウンダ",
+        "capacity_mb": 18,
+        "address": null,
+        "parameters": [],
+        "abilities": [
+          "Bボタンバスター",
+          "Bためブーメラン",
+          "B + 左でシールド",
+          "カスタムHPバグ (Lv1)"
+        ],
+        "traits": [
+          "Bボタンバスター",
+          "Bためブーメラン",
+          "B + 左でシールド",
+          "カスタムHPバグ (Lv1)"
+        ],
+        "charge_shot": "Bためブーメラン",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A023",
+        "version": 5,
+        "name": "ゲイラーク",
+        "capacity_mb": 17,
+        "address": null,
+        "parameters": [
+          "HP + 100",
+          "アクアボディ"
+        ],
+        "abilities": [
+          "BためWショット",
+          "ダメージもうもく"
+        ],
+        "traits": [
+          "HP + 100",
+          "アクアボディ",
+          "BためWショット",
+          "ダメージもうもく"
+        ],
+        "charge_shot": "BためWショット",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A024",
+        "version": 5,
+        "name": "マルモコ",
+        "capacity_mb": 5,
+        "address": null,
+        "parameters": [],
+        "abilities": [
+          "CSついかこうか",
+          "Fバリア"
+        ],
+        "traits": [
+          "CSついかこうか",
+          "Fバリア"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A025",
+        "version": 5,
+        "name": "プルメロ",
+        "capacity_mb": 15,
+        "address": null,
+        "parameters": [
+          "HP + 90"
+        ],
+        "abilities": [
+          "スーパーアーマー",
+          "いどうバグ"
+        ],
+        "traits": [
+          "HP + 90",
+          "スーパーアーマー",
+          "いどうバグ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A026",
+        "version": 5,
+        "name": "ザエモン",
+        "capacity_mb": 20,
+        "address": null,
+        "parameters": [
+          "HP + 60"
+        ],
+        "abilities": [
+          "BためサムライS",
+          "バスターからうち (1/4)",
+          "CS暴発 (1/4)"
+        ],
+        "traits": [
+          "HP + 60",
+          "BためサムライS",
+          "バスターからうち (1/4)",
+          "CS暴発 (1/4)"
+        ],
+        "charge_shot": "BためサムライS",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A027",
+        "version": 5,
+        "name": "キャタック",
+        "capacity_mb": 20,
+        "address": null,
+        "parameters": [
+          "HP + 100"
+        ],
+        "abilities": [
+          "スーパーアーマー",
+          "エアシューズ"
+        ],
+        "traits": [
+          "HP + 100",
+          "スーパーアーマー",
+          "エアシューズ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A028",
+        "version": 5,
+        "name": "チャンプル",
+        "capacity_mb": 15,
+        "address": null,
+        "parameters": [
+          "HP + 100",
+          "ファイアボディ",
+          "ラピッド + 1",
+          "チャージ + 1"
+        ],
+        "abilities": [
+          "CSついかこうか"
+        ],
+        "traits": [
+          "HP + 100",
+          "ファイアボディ",
+          "ラピッド + 1",
+          "チャージ + 1",
+          "CSついかこうか"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A029",
+        "version": 5,
+        "name": "ウズリム",
+        "capacity_mb": 20,
+        "address": null,
+        "parameters": [
+          "HP + 80",
+          "アクアボディ"
+        ],
+        "abilities": [
+          "バスターみず",
+          "いどうで水 (1/4)"
+        ],
+        "traits": [
+          "HP + 80",
+          "アクアボディ",
+          "バスターみず",
+          "いどうで水 (1/4)"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A030",
+        "version": 5,
+        "name": "サボテコロン",
+        "capacity_mb": 16,
+        "address": null,
+        "parameters": [
+          "HP + 60",
+          "ウッドボディ"
+        ],
+        "abilities": [
+          "スーパーアーマー",
+          "フロートシューズ"
+        ],
+        "traits": [
+          "HP + 60",
+          "ウッドボディ",
+          "スーパーアーマー",
+          "フロートシューズ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A031",
+        "version": 5,
+        "name": "ロール",
+        "capacity_mb": 40,
+        "address": null,
+        "parameters": [
+          "HP - 5%"
+        ],
+        "abilities": [
+          "CSチップはかい",
+          "Fバリア",
+          "バトルHPバグ"
+        ],
+        "traits": [
+          "HP - 5%",
+          "CSチップはかい",
+          "Fバリア",
+          "バトルHPバグ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A032",
+        "version": 5,
+        "name": "ガッツマン",
+        "capacity_mb": 35,
+        "address": null,
+        "parameters": [
+          "HP + 300"
+        ],
+        "abilities": [
+          "アンダーシャツ",
+          "Fバリア"
+        ],
+        "traits": [
+          "HP + 300",
+          "アンダーシャツ",
+          "Fバリア"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A033",
+        "version": 5,
+        "name": "ファイアマン",
+        "capacity_mb": 43,
+        "address": null,
+        "parameters": [
+          "HP + 30%",
+          "ファイアボディ"
+        ],
+        "abilities": [
+          "バスターついか",
+          "BためFアーム"
+        ],
+        "traits": [
+          "HP + 30%",
+          "ファイアボディ",
+          "バスターついか",
+          "BためFアーム"
+        ],
+        "charge_shot": "BためFアーム",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A034",
+        "version": 5,
+        "name": "フォルテ",
+        "capacity_mb": 45,
+        "address": null,
+        "parameters": [
+          "HP + 200",
+          "アタック + 5",
+          "ラピッド + 5",
+          "チャージ + 5",
+          "ソウルタイム - 2"
+        ],
+        "abilities": [],
+        "traits": [
+          "HP + 200",
+          "アタック + 5",
+          "ラピッド + 5",
+          "チャージ + 5",
+          "ソウルタイム - 2"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A035",
+        "version": 5,
+        "name": "クイックマン",
+        "capacity_mb": 38,
+        "address": null,
+        "parameters": [
+          "HP - 10%",
+          "ラピッド + 5",
+          "チャージ + 5"
+        ],
+        "abilities": [
+          "クイックゲージ"
+        ],
+        "traits": [
+          "HP - 10%",
+          "ラピッド + 5",
+          "チャージ + 5",
+          "クイックゲージ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A036",
+        "version": 5,
+        "name": "スネークマン",
+        "capacity_mb": 40,
+        "address": null,
+        "parameters": [
+          "HP + 25%",
+          "ウッドボディ"
+        ],
+        "abilities": [
+          "ミリオネア"
+        ],
+        "traits": [
+          "HP + 25%",
+          "ウッドボディ",
+          "ミリオネア"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A037",
+        "version": 5,
+        "name": "バブルマン",
+        "capacity_mb": 37,
+        "address": null,
+        "parameters": [
+          "HP - 50",
+          "アクアボディ"
+        ],
+        "abilities": [
+          "Fバブルラップ",
+          "シノビダッシュ"
+        ],
+        "traits": [
+          "HP - 50",
+          "アクアボディ",
+          "Fバブルラップ",
+          "シノビダッシュ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A038",
+        "version": 5,
+        "name": "フレイムマン",
+        "capacity_mb": 45,
+        "address": null,
+        "parameters": [
+          "HP - 10%",
+          "ファイアボディ"
+        ],
+        "abilities": [
+          "チップリカバリー (40)"
+        ],
+        "traits": [
+          "HP - 10%",
+          "ファイアボディ",
+          "チップリカバリー (40)"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A039",
+        "version": 5,
+        "name": "メタルマン",
+        "capacity_mb": 46,
+        "address": null,
+        "parameters": [
+          "HP + 300",
+          "アタック × 2",
+          "カスタム - 2"
+        ],
+        "abilities": [
+          "スーパーアーマー",
+          "CSにブレイク"
+        ],
+        "traits": [
+          "HP + 300",
+          "アタック × 2",
+          "カスタム - 2",
+          "スーパーアーマー",
+          "CSにブレイク"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A040",
+        "version": 5,
+        "name": "シェードマン",
+        "capacity_mb": 43,
+        "address": null,
+        "parameters": [
+          "HP - 70",
+          "ソウルタイム - 1"
+        ],
+        "abilities": [
+          "フロートシューズ",
+          "エアシューズ",
+          "BためパルスB"
+        ],
+        "traits": [
+          "HP - 70",
+          "ソウルタイム - 1",
+          "フロートシューズ",
+          "エアシューズ",
+          "BためパルスB"
+        ],
+        "charge_shot": "BためパルスB",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A041",
+        "version": 5,
+        "name": "スパークマン",
+        "capacity_mb": 43,
+        "address": null,
+        "parameters": [
+          "HP + 140",
+          "エレキボディ"
+        ],
+        "abilities": [
+          "CSにもうもく",
+          "ノーマルゲージ"
+        ],
+        "traits": [
+          "HP + 140",
+          "エレキボディ",
+          "CSにもうもく",
+          "ノーマルゲージ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A042",
+        "version": 5,
+        "name": "ジャンクマン",
+        "capacity_mb": 40,
+        "address": null,
+        "parameters": [
+          "HP + 150"
+        ],
+        "abilities": [
+          "BためポルターG",
+          "バスターからうち (1/2)",
+          "CS暴発 (1/2)"
+        ],
+        "traits": [
+          "HP + 150",
+          "BためポルターG",
+          "バスターからうち (1/2)",
+          "CS暴発 (1/2)"
+        ],
+        "charge_shot": "BためポルターG",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A043",
+        "version": 5,
+        "name": "ジャイロマン",
+        "capacity_mb": 45,
+        "address": null,
+        "parameters": [
+          "HP - 5%"
+        ],
+        "abilities": [
+          "フロートシューズ",
+          "エアシューズ",
+          "ビートサポート"
+        ],
+        "traits": [
+          "HP - 5%",
+          "フロートシューズ",
+          "エアシューズ",
+          "ビートサポート"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A044",
+        "version": 5,
+        "name": "メディ",
+        "capacity_mb": 45,
+        "address": null,
+        "parameters": [],
+        "abilities": [
+          "チップリカバリー (50)",
+          "タンゴサポート",
+          "ダメージバグ",
+          "カスタムHPバグ (Lv1)"
+        ],
+        "traits": [
+          "チップリカバリー (50)",
+          "タンゴサポート",
+          "ダメージバグ",
+          "カスタムHPバグ (Lv1)"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A045",
+        "version": 5,
+        "name": "コスモマン",
+        "capacity_mb": 44,
+        "address": null,
+        "parameters": [
+          "HP - 20%",
+          "メガフォルダ + 1",
+          "ギガフォルダ + 1"
+        ],
+        "abilities": [],
+        "traits": [
+          "HP - 20%",
+          "メガフォルダ + 1",
+          "ギガフォルダ + 1"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A046",
+        "version": 5,
+        "name": "炎山のカスタマイズ",
+        "capacity_mb": 35,
+        "address": null,
+        "parameters": [
+          "カスタム + 1"
+        ],
+        "abilities": [
+          "Bボタンソード",
+          "BためワイドS"
+        ],
+        "traits": [
+          "カスタム + 1",
+          "Bボタンソード",
+          "BためワイドS"
+        ],
+        "charge_shot": "BためワイドS",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A047",
+        "version": 5,
+        "name": "ヒノケンのカスタマイズ",
+        "capacity_mb": 35,
+        "address": null,
+        "parameters": [
+          "HP + 300",
+          "ファイアボディ"
+        ],
+        "abilities": [],
+        "traits": [
+          "HP + 300",
+          "ファイアボディ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A048",
+        "version": 5,
+        "name": "エレキはくしゃくのカスタマイズ",
+        "capacity_mb": 35,
+        "address": null,
+        "parameters": [
+          "HP + 300",
+          "エレキボディ"
+        ],
+        "abilities": [],
+        "traits": [
+          "HP + 300",
+          "エレキボディ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A049",
+        "version": 5,
+        "name": "アネッタのカスタマイズ",
+        "capacity_mb": 47,
+        "address": null,
+        "parameters": [
+          "HP + 30%",
+          "ウッドボディ"
+        ],
+        "abilities": [],
+        "traits": [
+          "HP + 30%",
+          "ウッドボディ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-A050",
+        "version": 5,
+        "name": "コオリスキーのカスタマイズ",
+        "capacity_mb": 47,
+        "address": null,
+        "parameters": [
+          "HP + 30%",
+          "アクアボディ"
+        ],
+        "abilities": [],
+        "traits": [
+          "HP + 30%",
+          "アクアボディ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B001",
+        "version": 5,
+        "name": "カブタンク",
+        "capacity_mb": 7,
+        "address": null,
+        "parameters": [
+          "HP + 80"
+        ],
+        "abilities": [
+          "Bためミニボム",
+          "カスタムダメージ (50)"
+        ],
+        "traits": [
+          "HP + 80",
+          "Bためミニボム",
+          "カスタムダメージ (50)"
+        ],
+        "charge_shot": "Bためミニボム",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B002",
+        "version": 5,
+        "name": "ポワルド",
+        "capacity_mb": 10,
+        "address": null,
+        "parameters": [
+          "HP + 50"
+        ],
+        "abilities": [
+          "CSであな",
+          "ココロバグ"
+        ],
+        "traits": [
+          "HP + 50",
+          "CSであな",
+          "ココロバグ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B003",
+        "version": 5,
+        "name": "フロシェル",
+        "capacity_mb": 16,
+        "address": null,
+        "parameters": [
+          "HP + 140"
+        ],
+        "abilities": [
+          "Bボタンミニボム",
+          "Fバリア"
+        ],
+        "traits": [
+          "HP + 140",
+          "Bボタンミニボム",
+          "Fバリア"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B004",
+        "version": 5,
+        "name": "ハルドボルズ",
+        "capacity_mb": 10,
+        "address": null,
+        "parameters": [],
+        "abilities": [
+          "Bためホウガン",
+          "ココロバグ"
+        ],
+        "traits": [
+          "Bためホウガン",
+          "ココロバグ"
+        ],
+        "charge_shot": "Bためホウガン",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B005",
+        "version": 5,
+        "name": "クモンペ",
+        "capacity_mb": 10,
+        "address": null,
+        "parameters": [
+          "アクアボディ"
+        ],
+        "abilities": [
+          "スーパーアーマー",
+          "カスタムダメージ",
+          "カスタムHPバグ"
+        ],
+        "traits": [
+          "アクアボディ",
+          "スーパーアーマー",
+          "カスタムダメージ",
+          "カスタムHPバグ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B006",
+        "version": 5,
+        "name": "ガイアント",
+        "capacity_mb": 15,
+        "address": null,
+        "parameters": [
+          "HP + 100"
+        ],
+        "abilities": [
+          "フロートシューズ",
+          "エアシューズ",
+          "バスターヒビ"
+        ],
+        "traits": [
+          "HP + 100",
+          "フロートシューズ",
+          "エアシューズ",
+          "バスターヒビ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B007",
+        "version": 5,
+        "name": "ミノゴロモン",
+        "capacity_mb": 20,
+        "address": null,
+        "parameters": [
+          "ウッドボディ"
+        ],
+        "abilities": [
+          "チップリカバリー (30)",
+          "いどうでクサムラ (1/8)"
+        ],
+        "traits": [
+          "ウッドボディ",
+          "チップリカバリー (30)",
+          "いどうでクサムラ (1/8)"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B008",
+        "version": 5,
+        "name": "ファンカー",
+        "capacity_mb": 15,
+        "address": null,
+        "parameters": [
+          "HP - 50"
+        ],
+        "abilities": [
+          "Bためトルネード"
+        ],
+        "traits": [
+          "HP - 50",
+          "Bためトルネード"
+        ],
+        "charge_shot": "Bためトルネード",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B009",
+        "version": 5,
+        "name": "チクリート",
+        "capacity_mb": 18,
+        "address": null,
+        "parameters": [
+          "HP - 80"
+        ],
+        "abilities": [
+          "チップリカバリー (20)",
+          "バトルHPバグ"
+        ],
+        "traits": [
+          "HP - 80",
+          "チップリカバリー (20)",
+          "バトルHPバグ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B010",
+        "version": 5,
+        "name": "ラッシュ",
+        "capacity_mb": 11,
+        "address": null,
+        "parameters": [],
+        "abilities": [
+          "ラッシュサポート",
+          "ビートサポート",
+          "タンゴサポート"
+        ],
+        "traits": [
+          "ラッシュサポート",
+          "ビートサポート",
+          "タンゴサポート"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B011",
+        "version": 5,
+        "name": "ラビリー",
+        "capacity_mb": 8,
+        "address": null,
+        "parameters": [
+          "エレキボディ"
+        ],
+        "abilities": [
+          "スーパーアーマー",
+          "ステータスガード",
+          "Bためラビリング"
+        ],
+        "traits": [
+          "エレキボディ",
+          "スーパーアーマー",
+          "ステータスガード",
+          "Bためラビリング"
+        ],
+        "charge_shot": "Bためラビリング",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B012",
+        "version": 5,
+        "name": "フレイボー",
+        "capacity_mb": 20,
+        "address": null,
+        "parameters": [
+          "HP + 160",
+          "ファイアボディ"
+        ],
+        "abilities": [
+          "Bボタンクラック",
+          "いどうであな (1/2)"
+        ],
+        "traits": [
+          "HP + 160",
+          "ファイアボディ",
+          "Bボタンクラック",
+          "いどうであな (1/2)"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B013",
+        "version": 5,
+        "name": "エビロン",
+        "capacity_mb": 10,
+        "address": null,
+        "parameters": [
+          "アクアボディ",
+          "アタック - 1"
+        ],
+        "abilities": [
+          "BためバブルS"
+        ],
+        "traits": [
+          "アクアボディ",
+          "アタック - 1",
+          "BためバブルS"
+        ],
+        "charge_shot": "BためバブルS",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B014",
+        "version": 5,
+        "name": "UFOサニー",
+        "capacity_mb": 20,
+        "address": null,
+        "parameters": [],
+        "abilities": [
+          "CSチップはかい",
+          "チップリカバリー",
+          "いどうバグ"
+        ],
+        "traits": [
+          "CSチップはかい",
+          "チップリカバリー",
+          "いどうバグ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B015",
+        "version": 5,
+        "name": "ゲニン",
+        "capacity_mb": 18,
+        "address": null,
+        "parameters": [
+          "HP - 10%"
+        ],
+        "abilities": [
+          "Bためクナイ",
+          "シノビダッシュ"
+        ],
+        "traits": [
+          "HP - 10%",
+          "Bためクナイ",
+          "シノビダッシュ"
+        ],
+        "charge_shot": "Bためクナイ",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B016",
+        "version": 5,
+        "name": "マグマドラゴン",
+        "capacity_mb": 20,
+        "address": null,
+        "parameters": [
+          "HP + 150",
+          "ファイアボディ"
+        ],
+        "abilities": [
+          "エアシューズ",
+          "Fバリア",
+          "いどうであな (1/8)"
+        ],
+        "traits": [
+          "HP + 150",
+          "ファイアボディ",
+          "エアシューズ",
+          "Fバリア",
+          "いどうであな (1/8)"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B017",
+        "version": 5,
+        "name": "プロテクト",
+        "capacity_mb": 23,
+        "address": null,
+        "parameters": [
+          "ギガフォルダ + 1"
+        ],
+        "abilities": [
+          "アンダーシャツ",
+          "BためチャージS",
+          "B + 左"
+        ],
+        "traits": [
+          "ギガフォルダ + 1",
+          "アンダーシャツ",
+          "BためチャージS",
+          "B + 左"
+        ],
+        "charge_shot": "BためチャージS",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B018",
+        "version": 5,
+        "name": "ドゴーン",
+        "capacity_mb": 20,
+        "address": null,
+        "parameters": [
+          "ファイアボディ",
+          "アタック + 1",
+          "ラピッド - 3"
+        ],
+        "abilities": [
+          "CSであな"
+        ],
+        "traits": [
+          "ファイアボディ",
+          "アタック + 1",
+          "ラピッド - 3",
+          "CSであな"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B019",
+        "version": 5,
+        "name": "コリペン",
+        "capacity_mb": 18,
+        "address": null,
+        "parameters": [
+          "HP + 150",
+          "アクアボディ"
+        ],
+        "abilities": [
+          "いどうでこおり (3/8)"
+        ],
+        "traits": [
+          "HP + 150",
+          "アクアボディ",
+          "いどうでこおり (3/8)"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B020",
+        "version": 5,
+        "name": "スパークビー",
+        "capacity_mb": 20,
+        "address": null,
+        "parameters": [
+          "エレキボディ"
+        ],
+        "abilities": [
+          "BためチャージS",
+          "CSにもうもく",
+          "Fバリア"
+        ],
+        "traits": [
+          "エレキボディ",
+          "BためチャージS",
+          "CSにもうもく",
+          "Fバリア"
+        ],
+        "charge_shot": "BためチャージS",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B021",
+        "version": 5,
+        "name": "プロトバグ",
+        "capacity_mb": 16,
+        "address": null,
+        "parameters": [],
+        "abilities": [
+          "チップリカバリー (60)",
+          "バトルHPバグ (Lv2)"
+        ],
+        "traits": [
+          "チップリカバリー (60)",
+          "バトルHPバグ (Lv2)"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B022",
+        "version": 5,
+        "name": "N.O",
+        "capacity_mb": 13,
+        "address": null,
+        "parameters": [
+          "HP + 100"
+        ],
+        "abilities": [
+          "セルフリカバリー",
+          "バトルHPバグ",
+          "ステータスバグ (Lv1)"
+        ],
+        "traits": [
+          "HP + 100",
+          "セルフリカバリー",
+          "バトルHPバグ",
+          "ステータスバグ (Lv1)"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B023",
+        "version": 5,
+        "name": "パラボール",
+        "capacity_mb": 14,
+        "address": null,
+        "parameters": [
+          "エレキボディ"
+        ],
+        "abilities": [
+          "フロートシューズ",
+          "バスターついか",
+          "バッテリーモード"
+        ],
+        "traits": [
+          "エレキボディ",
+          "フロートシューズ",
+          "バスターついか",
+          "バッテリーモード"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B024",
+        "version": 5,
+        "name": "ダーマ",
+        "capacity_mb": 22,
+        "address": null,
+        "parameters": [
+          "HP - 15%"
+        ],
+        "abilities": [
+          "アンダーシャツ",
+          "BためAホッケー"
+        ],
+        "traits": [
+          "HP - 15%",
+          "アンダーシャツ",
+          "BためAホッケー"
+        ],
+        "charge_shot": "BためAホッケー",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B025",
+        "version": 5,
+        "name": "ウェザース",
+        "capacity_mb": 19,
+        "address": null,
+        "parameters": [],
+        "abilities": [
+          "バスタークサムラ",
+          "CSでマグマ",
+          "いどうでこおり (1/2)"
+        ],
+        "traits": [
+          "バスタークサムラ",
+          "CSでマグマ",
+          "いどうでこおり (1/2)"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B026",
+        "version": 5,
+        "name": "エレンプラ",
+        "capacity_mb": 20,
+        "address": null,
+        "parameters": [],
+        "abilities": [
+          "バスターついか",
+          "CSでどくぬま",
+          "ステータスバグ"
+        ],
+        "traits": [
+          "バスターついか",
+          "CSでどくぬま",
+          "ステータスバグ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B027",
+        "version": 5,
+        "name": "サーキラー",
+        "capacity_mb": 18,
+        "address": null,
+        "parameters": [],
+        "abilities": [
+          "BためサークルG",
+          "いどうバグ"
+        ],
+        "traits": [
+          "BためサークルG",
+          "いどうバグ"
+        ],
+        "charge_shot": "BためサークルG",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B028",
+        "version": 5,
+        "name": "ドリクロール",
+        "capacity_mb": 17,
+        "address": null,
+        "parameters": [
+          "ラピッド + 3",
+          "チャージ + 3"
+        ],
+        "abilities": [
+          "BためドリルA",
+          "ダメージこんらん"
+        ],
+        "traits": [
+          "ラピッド + 3",
+          "チャージ + 3",
+          "BためドリルA",
+          "ダメージこんらん"
+        ],
+        "charge_shot": "BためドリルA",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B029",
+        "version": 5,
+        "name": "パルスバット",
+        "capacity_mb": 25,
+        "address": null,
+        "parameters": [
+          "HP - 5%"
+        ],
+        "abilities": [
+          "エアシューズ",
+          "BためパルスB"
+        ],
+        "traits": [
+          "HP - 5%",
+          "エアシューズ",
+          "BためパルスB"
+        ],
+        "charge_shot": "BためパルスB",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B030",
+        "version": 5,
+        "name": "アップルサム",
+        "capacity_mb": 24,
+        "address": null,
+        "parameters": [
+          "ウッドボディ"
+        ],
+        "abilities": [
+          "ステータスガード",
+          "バスターからうち (1/8)",
+          "CS暴発 (1/4)",
+          "ココロバグ"
+        ],
+        "traits": [
+          "ウッドボディ",
+          "ステータスガード",
+          "バスターからうち (1/8)",
+          "CS暴発 (1/4)",
+          "ココロバグ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B031",
+        "version": 5,
+        "name": "ウッドマン",
+        "capacity_mb": 45,
+        "address": null,
+        "parameters": [
+          "HP + 25%",
+          "ウッドボディ"
+        ],
+        "abilities": [
+          "ステータスガード",
+          "バスターついか",
+          "BためチャージS"
+        ],
+        "traits": [
+          "HP + 25%",
+          "ウッドボディ",
+          "ステータスガード",
+          "バスターついか",
+          "BためチャージS"
+        ],
+        "charge_shot": "BためチャージS",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B032",
+        "version": 5,
+        "name": "エレキマン",
+        "capacity_mb": 35,
+        "address": null,
+        "parameters": [
+          "HP + 200",
+          "エレキボディ"
+        ],
+        "abilities": [
+          "B + 左",
+          "セルフリカバリー"
+        ],
+        "traits": [
+          "HP + 200",
+          "エレキボディ",
+          "B + 左",
+          "セルフリカバリー"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B033",
+        "version": 5,
+        "name": "ブルース",
+        "capacity_mb": 45,
+        "address": null,
+        "parameters": [
+          "HP + 100"
+        ],
+        "abilities": [
+          "BためワイドB",
+          "B + 左でシールド"
+        ],
+        "traits": [
+          "HP + 100",
+          "BためワイドB",
+          "B + 左でシールド"
+        ],
+        "charge_shot": "BためワイドB",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B034",
+        "version": 5,
+        "name": "ボンバーマン",
+        "capacity_mb": 43,
+        "address": null,
+        "parameters": [
+          "HP + 150",
+          "ファイアボディ",
+          "カスタム - 1"
+        ],
+        "abilities": [
+          "BためブラックB"
+        ],
+        "traits": [
+          "HP + 150",
+          "ファイアボディ",
+          "カスタム - 1",
+          "BためブラックB"
+        ],
+        "charge_shot": "BためブラックB",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B035",
+        "version": 5,
+        "name": "マジックマン",
+        "capacity_mb": 44,
+        "address": null,
+        "parameters": [
+          "HP - 200",
+          "カスタム + 1",
+          "ソウルタイム + 2"
+        ],
+        "abilities": [],
+        "traits": [
+          "HP - 200",
+          "カスタム + 1",
+          "ソウルタイム + 2"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B036",
+        "version": 5,
+        "name": "ヒートマン",
+        "capacity_mb": 45,
+        "address": null,
+        "parameters": [
+          "HP + 100",
+          "ファイアボディ",
+          "アタック + 2"
+        ],
+        "abilities": [
+          "BためチャージS",
+          "CSでマグマ"
+        ],
+        "traits": [
+          "HP + 100",
+          "ファイアボディ",
+          "アタック + 2",
+          "BためチャージS",
+          "CSでマグマ"
+        ],
+        "charge_shot": "BためチャージS",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B037",
+        "version": 5,
+        "name": "ゲートマン",
+        "capacity_mb": 46,
+        "address": null,
+        "parameters": [
+          "HP + 150",
+          "カスタム + 2"
+        ],
+        "abilities": [
+          "ノーマルゲージ"
+        ],
+        "traits": [
+          "HP + 150",
+          "カスタム + 2",
+          "ノーマルゲージ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B038",
+        "version": 5,
+        "name": "フラッシュマン",
+        "capacity_mb": 46,
+        "address": null,
+        "parameters": [
+          "HP + 20%",
+          "エレキボディ"
+        ],
+        "abilities": [
+          "CSにマヒ",
+          "B + 左"
+        ],
+        "traits": [
+          "HP + 20%",
+          "エレキボディ",
+          "CSにマヒ",
+          "B + 左"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B039",
+        "version": 5,
+        "name": "ドリルマン",
+        "capacity_mb": 47,
+        "address": null,
+        "parameters": [
+          "HP + 200"
+        ],
+        "abilities": [
+          "エアシューズ",
+          "BためドリルA",
+          "いどうであな (1/4)"
+        ],
+        "traits": [
+          "HP + 200",
+          "エアシューズ",
+          "BためドリルA",
+          "いどうであな (1/4)"
+        ],
+        "charge_shot": "BためドリルA",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B040",
+        "version": 5,
+        "name": "キングマン",
+        "capacity_mb": 45,
+        "address": null,
+        "parameters": [
+          "HP - 150",
+          "カスタム + 2",
+          "メガフォルダ + 1"
+        ],
+        "abilities": [],
+        "traits": [
+          "HP - 150",
+          "カスタム + 2",
+          "メガフォルダ + 1"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B041",
+        "version": 5,
+        "name": "アクアマン",
+        "capacity_mb": 40,
+        "address": null,
+        "parameters": [
+          "HP + 170",
+          "アクアボディ"
+        ],
+        "abilities": [
+          "アンダーシャツ",
+          "Bためオーシャン"
+        ],
+        "traits": [
+          "HP + 170",
+          "アクアボディ",
+          "アンダーシャツ",
+          "Bためオーシャン"
+        ],
+        "charge_shot": "Bためオーシャン",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B042",
+        "version": 5,
+        "name": "ウインドマン",
+        "capacity_mb": 46,
+        "address": null,
+        "parameters": [
+          "HP + 120",
+          "アタック - 2"
+        ],
+        "abilities": [
+          "エアシューズ",
+          "CSでバリアけし"
+        ],
+        "traits": [
+          "HP + 120",
+          "アタック - 2",
+          "エアシューズ",
+          "CSでバリアけし"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B043",
+        "version": 5,
+        "name": "レーザーマン",
+        "capacity_mb": 47,
+        "address": null,
+        "parameters": [
+          "HP + 250",
+          "ソウルタイム - 1"
+        ],
+        "abilities": [
+          "CSにリセット"
+        ],
+        "traits": [
+          "HP + 250",
+          "ソウルタイム - 1",
+          "CSにリセット"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B044",
+        "version": 5,
+        "name": "カーネル",
+        "capacity_mb": 42,
+        "address": null,
+        "parameters": [
+          "HP + 280"
+        ],
+        "abilities": [
+          "BためCキャノン"
+        ],
+        "traits": [
+          "HP + 280",
+          "BためCキャノン"
+        ],
+        "charge_shot": "BためCキャノン",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B045",
+        "version": 5,
+        "name": "トマホークマン",
+        "capacity_mb": 40,
+        "address": null,
+        "parameters": [
+          "HP + 200",
+          "ウッドボディ",
+          "アタック + 3",
+          "メガフォルダ - 1"
+        ],
+        "abilities": [
+          "スーパーアーマー"
+        ],
+        "traits": [
+          "HP + 200",
+          "ウッドボディ",
+          "アタック + 3",
+          "メガフォルダ - 1",
+          "スーパーアーマー"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B046",
+        "version": 5,
+        "name": "熱斗のカスタマイズ",
+        "capacity_mb": 25,
+        "address": null,
+        "parameters": [
+          "ノーマルボディ",
+          "メガフォルダ + 2"
+        ],
+        "abilities": [
+          "Bボタンバスター",
+          "BためチャージS"
+        ],
+        "traits": [
+          "ノーマルボディ",
+          "メガフォルダ + 2",
+          "Bボタンバスター",
+          "BためチャージS"
+        ],
+        "charge_shot": "BためチャージS",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B047",
+        "version": 5,
+        "name": "デカオのカスタマイズ",
+        "capacity_mb": 40,
+        "address": null,
+        "parameters": [
+          "HP + 150",
+          "アタック + 5"
+        ],
+        "abilities": [],
+        "traits": [
+          "HP + 150",
+          "アタック + 5"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B048",
+        "version": 5,
+        "name": "まどいのカスタマイズ",
+        "capacity_mb": 5,
+        "address": null,
+        "parameters": [],
+        "abilities": [
+          "ステータスバグ (Lv2)",
+          "ココロバグ"
+        ],
+        "traits": [
+          "ステータスバグ (Lv2)",
+          "ココロバグ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B049",
+        "version": 5,
+        "name": "マハ・ジャラマのバグしゅうせい",
+        "capacity_mb": 17,
+        "address": null,
+        "parameters": [],
+        "abilities": [
+          "いどうバグ",
+          "パネルバグ"
+        ],
+        "traits": [
+          "いどうバグ",
+          "パネルバグ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-B050",
+        "version": 5,
+        "name": "トラキチの戦じゅつ",
+        "capacity_mb": 64,
+        "address": null,
+        "parameters": [],
+        "abilities": [
+          "ラッシュサポート",
+          "ビートサポート",
+          "タンゴサポート"
+        ],
+        "traits": [
+          "ラッシュサポート",
+          "ビートサポート",
+          "タンゴサポート"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-C001",
+        "version": 5,
+        "name": "ドリームウイルス",
+        "capacity_mb": 55,
+        "address": null,
+        "parameters": [
+          "HP + 10%"
+        ],
+        "abilities": [
+          "Fドリームオーラ",
+          "カスタムダメージ (100)"
+        ],
+        "traits": [
+          "HP + 10%",
+          "Fドリームオーラ",
+          "カスタムダメージ (100)"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-C002",
+        "version": 5,
+        "name": "ゴスペル",
+        "capacity_mb": 60,
+        "address": null,
+        "parameters": [
+          "HP + 600"
+        ],
+        "abilities": [
+          "ココロバグ",
+          "バトルHPバグ (Lv2)",
+          "カスタムHPバグ (Lv2)",
+          "ステータスバグ(Lv2)"
+        ],
+        "traits": [
+          "HP + 600",
+          "ココロバグ",
+          "バトルHPバグ (Lv2)",
+          "カスタムHPバグ (Lv2)",
+          "ステータスバグ(Lv2)"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-C003",
+        "version": 5,
+        "name": "セレナード",
+        "capacity_mb": 50,
+        "address": null,
+        "parameters": [
+          "HP - 20%"
+        ],
+        "abilities": [
+          "Bためリフレクト",
+          "チップリカバリー (100)"
+        ],
+        "traits": [
+          "HP - 20%",
+          "Bためリフレクト",
+          "チップリカバリー (100)"
+        ],
+        "charge_shot": "Bためリフレクト",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-C004",
+        "version": 5,
+        "name": "プロト",
+        "capacity_mb": 55,
+        "address": null,
+        "parameters": [
+          "HP + 100",
+          "カスタム - 3",
+          "ギガフォルダ + 2"
+        ],
+        "abilities": [],
+        "traits": [
+          "HP + 100",
+          "カスタム - 3",
+          "ギガフォルダ + 2"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-C005",
+        "version": 5,
+        "name": "フォルテGS",
+        "capacity_mb": 59,
+        "address": null,
+        "parameters": [
+          "HP + 300"
+        ],
+        "abilities": [
+          "CSにHPバグ",
+          "ステータスバグ (Lv2)"
+        ],
+        "traits": [
+          "HP + 300",
+          "CSにHPバグ",
+          "ステータスバグ (Lv2)"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-C006",
+        "version": 5,
+        "name": "デューオ",
+        "capacity_mb": 70,
+        "address": null,
+        "parameters": [
+          "HP + 40%",
+          "メガフォルダ + 1",
+          "ギガフォルダ + 1"
+        ],
+        "abilities": [],
+        "traits": [
+          "HP + 40%",
+          "メガフォルダ + 1",
+          "ギガフォルダ + 1"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-C007",
+        "version": 5,
+        "name": "フォルテXX",
+        "capacity_mb": 70,
+        "address": null,
+        "parameters": [
+          "HP + 400"
+        ],
+        "abilities": [
+          "フロートシューズ",
+          "エアシューズ",
+          "Fバリア200",
+          "バトルHPバグ (Lv4)"
+        ],
+        "traits": [
+          "HP + 400",
+          "フロートシューズ",
+          "エアシューズ",
+          "Fバリア200",
+          "バトルHPバグ (Lv4)"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-C008",
+        "version": 5,
+        "name": "ネビュラグレイ",
+        "capacity_mb": 70,
+        "address": null,
+        "parameters": [
+          "HP - 30%"
+        ],
+        "abilities": [
+          "BためダークS",
+          "バトルHPバグ (Lv2)",
+          "カスタムHPバグ (Lv2)"
+        ],
+        "traits": [
+          "HP - 30%",
+          "BためダークS",
+          "バトルHPバグ (Lv2)",
+          "カスタムHPバグ (Lv2)"
+        ],
+        "charge_shot": "BためダークS",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-C009",
+        "version": 5,
+        "name": "パパのしゅうせいプログラム",
+        "capacity_mb": 50,
+        "address": null,
+        "parameters": [],
+        "abilities": [
+          "バグストッパー"
+        ],
+        "traits": [
+          "バグストッパー"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "136-C010",
+        "version": 5,
+        "name": "光彩斗",
+        "capacity_mb": 80,
+        "address": null,
+        "parameters": [
+          "HP - 50%",
+          "アタック × 2",
+          "カスタム + 3",
+          "メガフォルダ + 2",
+          "ギガフォルダ + 1"
+        ],
+        "abilities": [],
+        "traits": [
+          "HP - 50%",
+          "アタック × 2",
+          "カスタム + 3",
+          "メガフォルダ + 2",
+          "ギガフォルダ + 1"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "137-D001",
+        "version": 5,
+        "name": "フォルテクロスロックマン （チームオブブルース）",
+        "capacity_mb": 70,
+        "address": null,
+        "parameters": [
+          "HP + 200",
+          "ノーマルボディ",
+          "メガフォルダ - 2"
+        ],
+        "abilities": [
+          "スーパーアーマー",
+          "トリプルバスター",
+          "BためSバスター"
+        ],
+        "traits": [
+          "HP + 200",
+          "ノーマルボディ",
+          "メガフォルダ - 2",
+          "スーパーアーマー",
+          "トリプルバスター",
+          "BためSバスター"
+        ],
+        "charge_shot": "BためSバスター",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      },
+      {
+        "id": "137-D001-フォルテクロスロックマン-チ-ムオブカ-ネル",
+        "version": 5,
+        "name": "フォルテクロスロックマン （チームオブカーネル）",
+        "capacity_mb": 70,
+        "address": null,
+        "parameters": [
+          "HP + 20%",
+          "ノーマルボディ",
+          "メガフォルダ - 2"
+        ],
+        "abilities": [
+          "フロートシューズ",
+          "トリプルバスター",
+          "BためヘルズR"
+        ],
+        "traits": [
+          "HP + 20%",
+          "ノーマルボディ",
+          "メガフォルダ - 2",
+          "フロートシューズ",
+          "トリプルバスター",
+          "BためヘルズR"
+        ],
+        "charge_shot": "BためヘルズR",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe5.html"
+      }
+    ],
+    "6": [
+      {
+        "id": "137-A001",
+        "version": 6,
+        "name": "キャノーダム",
+        "capacity_mb": 10,
+        "address": null,
+        "parameters": [
+          "HP - 40",
+          "アタック + 1"
+        ],
+        "abilities": [
+          "BためMキャノン"
+        ],
+        "traits": [
+          "HP - 40",
+          "アタック + 1",
+          "BためMキャノン"
+        ],
+        "charge_shot": "BためMキャノン",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A002",
+        "version": 6,
+        "name": "アモナキュール",
+        "capacity_mb": 16,
+        "address": null,
+        "parameters": [
+          "HP + 80",
+          "アクアボディ",
+          "アタック - 1"
+        ],
+        "abilities": [
+          "Fバブルラップ"
+        ],
+        "traits": [
+          "HP + 80",
+          "アクアボディ",
+          "アタック - 1",
+          "Fバブルラップ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A003",
+        "version": 6,
+        "name": "コルドベア",
+        "capacity_mb": 18,
+        "address": null,
+        "parameters": [
+          "HP + 140",
+          "アクアボディ"
+        ],
+        "abilities": [
+          "BためアイスC",
+          "いどうでこおり (1/4)"
+        ],
+        "traits": [
+          "HP + 140",
+          "アクアボディ",
+          "BためアイスC",
+          "いどうでこおり (1/4)"
+        ],
+        "charge_shot": "BためアイスC",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A004",
+        "version": 6,
+        "name": "ジーラ",
+        "capacity_mb": 12,
+        "address": null,
+        "parameters": [
+          "アタック + 3"
+        ],
+        "abilities": [
+          "フロートシューズ",
+          "エアシューズ"
+        ],
+        "traits": [
+          "アタック + 3",
+          "フロートシューズ",
+          "エアシューズ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A005",
+        "version": 6,
+        "name": "メガリア",
+        "capacity_mb": 20,
+        "address": null,
+        "parameters": [
+          "HP - 80",
+          "チャージ + 4"
+        ],
+        "abilities": [
+          "エアシューズ",
+          "Fバリア100"
+        ],
+        "traits": [
+          "HP - 80",
+          "チャージ + 4",
+          "エアシューズ",
+          "Fバリア100"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A006",
+        "version": 6,
+        "name": "メテファイア",
+        "capacity_mb": 20,
+        "address": null,
+        "parameters": [
+          "ファイアボディ"
+        ],
+        "abilities": [
+          "Bボタンメテオ1",
+          "いどうバグ"
+        ],
+        "traits": [
+          "ファイアボディ",
+          "Bボタンメテオ1",
+          "いどうバグ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A007",
+        "version": 6,
+        "name": "キルプラント",
+        "capacity_mb": 19,
+        "address": null,
+        "parameters": [
+          "ウッドボディ"
+        ],
+        "abilities": [
+          "エアシューズ",
+          "BためクサムラS"
+        ],
+        "traits": [
+          "ウッドボディ",
+          "エアシューズ",
+          "BためクサムラS"
+        ],
+        "charge_shot": "BためクサムラS",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A008",
+        "version": 6,
+        "name": "ダークシャドー",
+        "capacity_mb": 6,
+        "address": null,
+        "parameters": [],
+        "abilities": [
+          "ステータスガード",
+          "Bボタンソード",
+          "Bためインビジ"
+        ],
+        "traits": [
+          "ステータスガード",
+          "Bボタンソード",
+          "Bためインビジ"
+        ],
+        "charge_shot": "Bためインビジ",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A009",
+        "version": 6,
+        "name": "ボンビートル",
+        "capacity_mb": 11,
+        "address": null,
+        "parameters": [
+          "HP + 100"
+        ],
+        "abilities": [
+          "Bボタンミニボム",
+          "BためチャージS"
+        ],
+        "traits": [
+          "HP + 100",
+          "Bボタンミニボム",
+          "BためチャージS"
+        ],
+        "charge_shot": "BためチャージS",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A010",
+        "version": 6,
+        "name": "ヘビーアレイ",
+        "capacity_mb": 15,
+        "address": null,
+        "parameters": [
+          "アタック + 1"
+        ],
+        "abilities": [
+          "スーパーアーマー",
+          "バスターついか"
+        ],
+        "traits": [
+          "アタック + 1",
+          "スーパーアーマー",
+          "バスターついか"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A011",
+        "version": 6,
+        "name": "アゾマータ",
+        "capacity_mb": 24,
+        "address": null,
+        "parameters": [
+          "HP - 20%",
+          "ウッドボディ"
+        ],
+        "abilities": [
+          "ステータスガード",
+          "B + 左"
+        ],
+        "traits": [
+          "HP - 20%",
+          "ウッドボディ",
+          "ステータスガード",
+          "B + 左"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A012",
+        "version": 6,
+        "name": "ジェライム",
+        "capacity_mb": 12,
+        "address": null,
+        "parameters": [
+          "HP + 30",
+          "アクアボディ"
+        ],
+        "abilities": [
+          "BためパネルS",
+          "ノーマルゲージ"
+        ],
+        "traits": [
+          "HP + 30",
+          "アクアボディ",
+          "BためパネルS",
+          "ノーマルゲージ"
+        ],
+        "charge_shot": "BためパネルS",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A013",
+        "version": 6,
+        "name": "ボルカノ",
+        "capacity_mb": 10,
+        "address": null,
+        "parameters": [
+          "ファイアボディ",
+          "チャージ + 4"
+        ],
+        "abilities": [
+          "BためブラックB",
+          "ココロバグ"
+        ],
+        "traits": [
+          "ファイアボディ",
+          "チャージ + 4",
+          "BためブラックB",
+          "ココロバグ"
+        ],
+        "charge_shot": "BためブラックB",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A014",
+        "version": 6,
+        "name": "ナンバーズ",
+        "capacity_mb": 17,
+        "address": null,
+        "parameters": [
+          "カスタム + 1",
+          "メガフォルダ + 1",
+          "ギガフォルダ + 1"
+        ],
+        "abilities": [
+          "BためチャージS",
+          "カスタムHPバグ (Lv2)"
+        ],
+        "traits": [
+          "カスタム + 1",
+          "メガフォルダ + 1",
+          "ギガフォルダ + 1",
+          "BためチャージS",
+          "カスタムHPバグ (Lv2)"
+        ],
+        "charge_shot": "BためチャージS",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A015",
+        "version": 6,
+        "name": "マグテクト",
+        "capacity_mb": 15,
+        "address": null,
+        "parameters": [
+          "HP - 5%",
+          "エレキボディ"
+        ],
+        "abilities": [
+          "フロートシューズ",
+          "CSで左すいよせ"
+        ],
+        "traits": [
+          "HP - 5%",
+          "エレキボディ",
+          "フロートシューズ",
+          "CSで左すいよせ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A016",
+        "version": 6,
+        "name": "クーモス",
+        "capacity_mb": 8,
+        "address": null,
+        "parameters": [
+          "HP + 60",
+          "ウッドボディ"
+        ],
+        "abilities": [
+          "いどうでクサムラ (1/4)"
+        ],
+        "traits": [
+          "HP + 60",
+          "ウッドボディ",
+          "いどうでクサムラ (1/4)"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A017",
+        "version": 6,
+        "name": "ボムボーイ",
+        "capacity_mb": 14,
+        "address": null,
+        "parameters": [],
+        "abilities": [
+          "バスター1マス右",
+          "CSついかこうか",
+          "いどうバグ",
+          "パネルバグ"
+        ],
+        "traits": [
+          "バスター1マス右",
+          "CSついかこうか",
+          "いどうバグ",
+          "パネルバグ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A018",
+        "version": 6,
+        "name": "ウドノート",
+        "capacity_mb": 13,
+        "address": null,
+        "parameters": [
+          "HP + 90",
+          "ウッドボディ"
+        ],
+        "abilities": [
+          "バスタークサムラ",
+          "ダメージバグ"
+        ],
+        "traits": [
+          "HP + 90",
+          "ウッドボディ",
+          "バスタークサムラ",
+          "ダメージバグ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A019",
+        "version": 6,
+        "name": "ピカラー",
+        "capacity_mb": 11,
+        "address": null,
+        "parameters": [
+          "HP + 5%",
+          "エレキボディ",
+          "アタック - 1"
+        ],
+        "abilities": [
+          "カスタムダメージ"
+        ],
+        "traits": [
+          "HP + 5%",
+          "エレキボディ",
+          "アタック - 1",
+          "カスタムダメージ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A020",
+        "version": 6,
+        "name": "エレオーガ",
+        "capacity_mb": 16,
+        "address": null,
+        "parameters": [
+          "HP + 50",
+          "エレキボディ"
+        ],
+        "abilities": [
+          "ココロバグ",
+          "ステータスバグ"
+        ],
+        "traits": [
+          "HP + 50",
+          "エレキボディ",
+          "ココロバグ",
+          "ステータスバグ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A021",
+        "version": 6,
+        "name": "ダルスト",
+        "capacity_mb": 12,
+        "address": null,
+        "parameters": [
+          "HP + 130",
+          "ファイアボディ"
+        ],
+        "abilities": [
+          "BためHバーナー",
+          "バトルHPバグ (Lv1)"
+        ],
+        "traits": [
+          "HP + 130",
+          "ファイアボディ",
+          "BためHバーナー",
+          "バトルHPバグ (Lv1)"
+        ],
+        "charge_shot": "BためHバーナー",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A022",
+        "version": 6,
+        "name": "センボン",
+        "capacity_mb": 11,
+        "address": null,
+        "parameters": [
+          "アクアボディ",
+          "ラピッド + 4"
+        ],
+        "abilities": [
+          "バスターからうち"
+        ],
+        "traits": [
+          "アクアボディ",
+          "ラピッド + 4",
+          "バスターからうち"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A023",
+        "version": 6,
+        "name": "ヒトデスタ",
+        "capacity_mb": 15,
+        "address": null,
+        "parameters": [
+          "アクアボディ"
+        ],
+        "abilities": [
+          "CSでバブル"
+        ],
+        "traits": [
+          "アクアボディ",
+          "CSでバブル"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A024",
+        "version": 6,
+        "name": "グラサン",
+        "capacity_mb": 8,
+        "address": null,
+        "parameters": [],
+        "abilities": [
+          "スーパーアーマー",
+          "Bためフラッシュボム"
+        ],
+        "traits": [
+          "スーパーアーマー",
+          "Bためフラッシュボム"
+        ],
+        "charge_shot": "Bためフラッシュボム",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A025",
+        "version": 6,
+        "name": "カカジー",
+        "capacity_mb": 14,
+        "address": null,
+        "parameters": [
+          "エレキボディ"
+        ],
+        "abilities": [
+          "BためドールT",
+          "チップリカバリー (30)",
+          "バスターからうち (1/4)",
+          "CS暴発 (1/8)"
+        ],
+        "traits": [
+          "エレキボディ",
+          "BためドールT",
+          "チップリカバリー (30)",
+          "バスターからうち (1/4)",
+          "CS暴発 (1/8)"
+        ],
+        "charge_shot": "BためドールT",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A026",
+        "version": 6,
+        "name": "ゼロプレーン",
+        "capacity_mb": 20,
+        "address": null,
+        "parameters": [
+          "HP - 10%"
+        ],
+        "abilities": [
+          "フロートシューズ",
+          "エアシューズ"
+        ],
+        "traits": [
+          "HP - 10%",
+          "フロートシューズ",
+          "エアシューズ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A027",
+        "version": 6,
+        "name": "レムゴン",
+        "capacity_mb": 19,
+        "address": null,
+        "parameters": [
+          "HP + 200"
+        ],
+        "abilities": [
+          "アンダーシャツ",
+          "ダメージHPバグ"
+        ],
+        "traits": [
+          "HP + 200",
+          "アンダーシャツ",
+          "ダメージHPバグ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A028",
+        "version": 6,
+        "name": "アルマン",
+        "capacity_mb": 12,
+        "address": null,
+        "parameters": [
+          "HP + 5%",
+          "チャージ - 3"
+        ],
+        "abilities": [
+          "CSにブレイク"
+        ],
+        "traits": [
+          "HP + 5%",
+          "チャージ - 3",
+          "CSにブレイク"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A029",
+        "version": 6,
+        "name": "ヤカーン",
+        "capacity_mb": 15,
+        "address": null,
+        "parameters": [],
+        "abilities": [
+          "Bためでスプレッド",
+          "B + 左でシールド",
+          "チップリカバリー (20)",
+          "カスタムダメージ (40)",
+          "バトルHPバグ"
+        ],
+        "traits": [
+          "Bためでスプレッド",
+          "B + 左でシールド",
+          "チップリカバリー (20)",
+          "カスタムダメージ (40)",
+          "バトルHPバグ"
+        ],
+        "charge_shot": "Bためでスプレッド",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A030",
+        "version": 6,
+        "name": "ツボリュウ",
+        "capacity_mb": 20,
+        "address": null,
+        "parameters": [
+          "HP + 180",
+          "メガフォルダ + 1"
+        ],
+        "abilities": [
+          "BためチャージS",
+          "ステータスバグ (Lv1)"
+        ],
+        "traits": [
+          "HP + 180",
+          "メガフォルダ + 1",
+          "BためチャージS",
+          "ステータスバグ (Lv1)"
+        ],
+        "charge_shot": "BためチャージS",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A031",
+        "version": 6,
+        "name": "ナンバーマン",
+        "capacity_mb": 35,
+        "address": null,
+        "parameters": [
+          "HP - 20%",
+          "カスタム + 3",
+          "メガフォルダ + 1",
+          "ギガフォルダ + 1"
+        ],
+        "abilities": [],
+        "traits": [
+          "HP - 20%",
+          "カスタム + 3",
+          "メガフォルダ + 1",
+          "ギガフォルダ + 1"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A032",
+        "version": 6,
+        "name": "アイスマン",
+        "capacity_mb": 25,
+        "address": null,
+        "parameters": [
+          "HP + 80",
+          "アクアボディ"
+        ],
+        "abilities": [
+          "スーパーアーマー",
+          "BためアイスS",
+          "カスタムHPバグ"
+        ],
+        "traits": [
+          "HP + 80",
+          "アクアボディ",
+          "スーパーアーマー",
+          "BためアイスS",
+          "カスタムHPバグ"
+        ],
+        "charge_shot": "BためアイスS",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A033",
+        "version": 6,
+        "name": "スカルマン",
+        "capacity_mb": 30,
+        "address": null,
+        "parameters": [
+          "HP + 100"
+        ],
+        "abilities": [
+          "CSにHPバグ",
+          "バトルHPバグ (Lv1)",
+          "ステータスバグ (Lv1)"
+        ],
+        "traits": [
+          "HP + 100",
+          "CSにHPバグ",
+          "バトルHPバグ (Lv1)",
+          "ステータスバグ (Lv1)"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A034",
+        "version": 6,
+        "name": "シャドーマン",
+        "capacity_mb": 38,
+        "address": null,
+        "parameters": [
+          "HP - 50"
+        ],
+        "abilities": [
+          "フロートシューズ",
+          "BためロングS",
+          "B + 左でカワリミ"
+        ],
+        "traits": [
+          "HP - 50",
+          "フロートシューズ",
+          "BためロングS",
+          "B + 左でカワリミ"
+        ],
+        "charge_shot": "BためロングS",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A035",
+        "version": 6,
+        "name": "カットマン",
+        "capacity_mb": 32,
+        "address": null,
+        "parameters": [
+          "HP - 100",
+          "アタック + 4"
+        ],
+        "abilities": [
+          "Bためヨーヨー"
+        ],
+        "traits": [
+          "HP - 100",
+          "アタック + 4",
+          "Bためヨーヨー"
+        ],
+        "charge_shot": "Bためヨーヨー",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A036",
+        "version": 6,
+        "name": "ナイトマン",
+        "capacity_mb": 45,
+        "address": null,
+        "parameters": [
+          "HP + 20%",
+          "アタック × 2"
+        ],
+        "abilities": [
+          "スーパーアーマー",
+          "アンダーシャツ",
+          "バスターからうち (1/4)",
+          "CS暴発 (1/16)"
+        ],
+        "traits": [
+          "HP + 20%",
+          "アタック × 2",
+          "スーパーアーマー",
+          "アンダーシャツ",
+          "バスターからうち (1/4)",
+          "CS暴発 (1/16)"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A037",
+        "version": 6,
+        "name": "トードマン",
+        "capacity_mb": 34,
+        "address": null,
+        "parameters": [
+          "アクアボディ",
+          "アタック - 1",
+          "チャージ - 3"
+        ],
+        "abilities": [
+          "CSにマヒ",
+          "バスターからうち"
+        ],
+        "traits": [
+          "アクアボディ",
+          "アタック - 1",
+          "チャージ - 3",
+          "CSにマヒ",
+          "バスターからうち"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A038",
+        "version": 6,
+        "name": "マグネットマン",
+        "capacity_mb": 37,
+        "address": null,
+        "parameters": [
+          "HP + 240",
+          "エレキボディ"
+        ],
+        "abilities": [
+          "CSついかこうか",
+          "B + 左であしどめ"
+        ],
+        "traits": [
+          "HP + 240",
+          "エレキボディ",
+          "CSついかこうか",
+          "B + 左であしどめ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A039",
+        "version": 6,
+        "name": "プラネットマン",
+        "capacity_mb": 40,
+        "address": null,
+        "parameters": [
+          "HP + 300",
+          "ウッドボディ"
+        ],
+        "abilities": [
+          "ステータスガード",
+          "エアシューズ",
+          "Bボタンクラック"
+        ],
+        "traits": [
+          "HP + 300",
+          "ウッドボディ",
+          "ステータスガード",
+          "エアシューズ",
+          "Bボタンクラック"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A040",
+        "version": 6,
+        "name": "ビーストマン",
+        "capacity_mb": 33,
+        "address": null,
+        "parameters": [
+          "ラピッド + 4"
+        ],
+        "abilities": [
+          "アンダーシャツ",
+          "BためフミコミZ",
+          "ラッシュサポート",
+          "いどうバグ"
+        ],
+        "traits": [
+          "ラピッド + 4",
+          "アンダーシャツ",
+          "BためフミコミZ",
+          "ラッシュサポート",
+          "いどうバグ"
+        ],
+        "charge_shot": "BためフミコミZ",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A041",
+        "version": 6,
+        "name": "デザートマン",
+        "capacity_mb": 36,
+        "address": null,
+        "parameters": [
+          "HP + 160",
+          "チャージ + 4"
+        ],
+        "abilities": [
+          "エアシューズ",
+          "ダメージバグ"
+        ],
+        "traits": [
+          "HP + 160",
+          "チャージ + 4",
+          "エアシューズ",
+          "ダメージバグ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A042",
+        "version": 6,
+        "name": "ヤマトマン",
+        "capacity_mb": 35,
+        "address": null,
+        "parameters": [
+          "HP + 10%",
+          "アタック + 1"
+        ],
+        "abilities": [
+          "B + 左リフレクト",
+          "カスタムHPバグ (Lv2)"
+        ],
+        "traits": [
+          "HP + 10%",
+          "アタック + 1",
+          "B + 左リフレクト",
+          "カスタムHPバグ (Lv2)"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A043",
+        "version": 6,
+        "name": "ビデオマン",
+        "capacity_mb": 32,
+        "address": null,
+        "parameters": [
+          "HP - 10%"
+        ],
+        "abilities": [
+          "CSで左やじるし",
+          "クイックゲージ"
+        ],
+        "traits": [
+          "HP - 10%",
+          "CSで左やじるし",
+          "クイックゲージ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A044",
+        "version": 6,
+        "name": "バーナーマン",
+        "capacity_mb": 29,
+        "address": null,
+        "parameters": [
+          "HP + 120",
+          "ファイアボディ",
+          "アタック + 2"
+        ],
+        "abilities": [
+          "カスタムダメージ (40)",
+          "ココロバグ"
+        ],
+        "traits": [
+          "HP + 120",
+          "ファイアボディ",
+          "アタック + 2",
+          "カスタムダメージ (40)",
+          "ココロバグ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A045",
+        "version": 6,
+        "name": "スターマン",
+        "capacity_mb": 32,
+        "address": null,
+        "parameters": [
+          "アタック - 2",
+          "メガフォルダ + 1"
+        ],
+        "abilities": [
+          "パネルバグ",
+          "ココロバグ",
+          "バトルHPバグ"
+        ],
+        "traits": [
+          "アタック - 2",
+          "メガフォルダ + 1",
+          "パネルバグ",
+          "ココロバグ",
+          "バトルHPバグ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A046",
+        "version": 6,
+        "name": "ブリザードマン",
+        "capacity_mb": 30,
+        "address": null,
+        "parameters": [
+          "HP + 60",
+          "アクアボディ"
+        ],
+        "abilities": [
+          "フロートシューズ",
+          "Bためブリザード"
+        ],
+        "traits": [
+          "HP + 60",
+          "アクアボディ",
+          "フロートシューズ",
+          "Bためブリザード"
+        ],
+        "charge_shot": "Bためブリザード",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A047",
+        "version": 6,
+        "name": "スワローマン",
+        "capacity_mb": 36,
+        "address": null,
+        "parameters": [],
+        "abilities": [
+          "エアシューズ",
+          "CSチップはかい",
+          "ビートサポート",
+          "ダメージこんらん"
+        ],
+        "traits": [
+          "エアシューズ",
+          "CSチップはかい",
+          "ビートサポート",
+          "ダメージこんらん"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A048",
+        "version": 6,
+        "name": "スラッシュマン",
+        "capacity_mb": 31,
+        "address": null,
+        "parameters": [
+          "アタック + 4"
+        ],
+        "abilities": [
+          "BためWソード",
+          "バスターからうち (1/4)",
+          "CS暴発 (1/16)"
+        ],
+        "traits": [
+          "アタック + 4",
+          "BためWソード",
+          "バスターからうち (1/4)",
+          "CS暴発 (1/16)"
+        ],
+        "charge_shot": "BためWソード",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A049",
+        "version": 6,
+        "name": "キラーマン",
+        "capacity_mb": 40,
+        "address": null,
+        "parameters": [
+          "HP - 10%",
+          "メガフォルダ + 1"
+        ],
+        "abilities": [
+          "CSでソクシ",
+          "バトルHPバグ"
+        ],
+        "traits": [
+          "HP - 10%",
+          "メガフォルダ + 1",
+          "CSでソクシ",
+          "バトルHPバグ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A050",
+        "version": 6,
+        "name": "グランドマン",
+        "capacity_mb": 43,
+        "address": null,
+        "parameters": [
+          "HP + 25%",
+          "カスタム - 1",
+          "メガフォルダ - 1"
+        ],
+        "abilities": [
+          "BためドリルA"
+        ],
+        "traits": [
+          "HP + 25%",
+          "カスタム - 1",
+          "メガフォルダ - 1",
+          "BためドリルA"
+        ],
+        "charge_shot": "BためドリルA",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A051",
+        "version": 6,
+        "name": "ダストマン",
+        "capacity_mb": 37,
+        "address": null,
+        "parameters": [
+          "HP + 140"
+        ],
+        "abilities": [
+          "バスターヒビ",
+          "B + 左でスイコミ",
+          "いどうでヒビ (1/8)"
+        ],
+        "traits": [
+          "HP + 140",
+          "バスターヒビ",
+          "B + 左でスイコミ",
+          "いどうでヒビ (1/8)"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A052",
+        "version": 6,
+        "name": "ブラストマン",
+        "capacity_mb": 28,
+        "address": null,
+        "parameters": [
+          "HP - 80",
+          "ファイアボディ",
+          "アタック + 1"
+        ],
+        "abilities": [
+          "フロートシューズ",
+          "パネルバグ"
+        ],
+        "traits": [
+          "HP - 80",
+          "ファイアボディ",
+          "アタック + 1",
+          "フロートシューズ",
+          "パネルバグ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-A053",
+        "version": 6,
+        "name": "サーカスマン",
+        "capacity_mb": 43,
+        "address": null,
+        "parameters": [
+          "HP-200",
+          "ギガフォルダ + 1"
+        ],
+        "abilities": [
+          "Fバリア",
+          "タンゴサポート"
+        ],
+        "traits": [
+          "HP-200",
+          "ギガフォルダ + 1",
+          "Fバリア",
+          "タンゴサポート"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B001",
+        "version": 6,
+        "name": "ハンディース",
+        "capacity_mb": 16,
+        "address": null,
+        "parameters": [
+          "HP + 100"
+        ],
+        "abilities": [
+          "BためCボム",
+          "チップリカバリー"
+        ],
+        "traits": [
+          "HP + 100",
+          "BためCボム",
+          "チップリカバリー"
+        ],
+        "charge_shot": "BためCボム",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B002",
+        "version": 6,
+        "name": "プクール",
+        "capacity_mb": 12,
+        "address": null,
+        "parameters": [
+          "アクアボディ"
+        ],
+        "abilities": [
+          "フロートシューズ",
+          "BためバブルSP",
+          "B + 左"
+        ],
+        "traits": [
+          "アクアボディ",
+          "フロートシューズ",
+          "BためバブルSP",
+          "B + 左"
+        ],
+        "charge_shot": "BためバブルSP",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B003",
+        "version": 6,
+        "name": "ジェリー",
+        "capacity_mb": 13,
+        "address": null,
+        "parameters": [
+          "HP + 120",
+          "アクアボディ",
+          "チャージ + 4"
+        ],
+        "abilities": [
+          "ヘビーゲージ"
+        ],
+        "traits": [
+          "HP + 120",
+          "アクアボディ",
+          "チャージ + 4",
+          "ヘビーゲージ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B004",
+        "version": 6,
+        "name": "ポイットン",
+        "capacity_mb": 13,
+        "address": null,
+        "parameters": [
+          "HP - 40",
+          "ウッドボディ"
+        ],
+        "abilities": [
+          "アンダーシャツ",
+          "Fバリア",
+          "ダメージバグ"
+        ],
+        "traits": [
+          "HP - 40",
+          "ウッドボディ",
+          "アンダーシャツ",
+          "Fバリア",
+          "ダメージバグ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B005",
+        "version": 6,
+        "name": "サテラ",
+        "capacity_mb": 8,
+        "address": null,
+        "parameters": [
+          "ラピッド + 4"
+        ],
+        "abilities": [
+          "エアシューズ",
+          "カスタムダメージ (20)"
+        ],
+        "traits": [
+          "ラピッド + 4",
+          "エアシューズ",
+          "カスタムダメージ (20)"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B006",
+        "version": 6,
+        "name": "パララ＆リモコゴロー",
+        "capacity_mb": 9,
+        "address": null,
+        "parameters": [
+          "HP + 80",
+          "エレキボディ"
+        ],
+        "abilities": [
+          "エアシューズ",
+          "バスターヒビ",
+          "いどうであな (1/8)"
+        ],
+        "traits": [
+          "HP + 80",
+          "エレキボディ",
+          "エアシューズ",
+          "バスターヒビ",
+          "いどうであな (1/8)"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B007",
+        "version": 6,
+        "name": "ユラ",
+        "capacity_mb": 8,
+        "address": null,
+        "parameters": [
+          "HP - 5%",
+          "エレキボディ"
+        ],
+        "abilities": [
+          "フロートシューズ",
+          "いどうバグ",
+          "ステータスバグ"
+        ],
+        "traits": [
+          "HP - 5%",
+          "エレキボディ",
+          "フロートシューズ",
+          "いどうバグ",
+          "ステータスバグ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B008",
+        "version": 6,
+        "name": "タコバル",
+        "capacity_mb": 14,
+        "address": null,
+        "parameters": [
+          "HP + 50",
+          "アクアボディ",
+          "アタック + 3"
+        ],
+        "abilities": [
+          "バスターからうち (1/4)",
+          "CS暴発 (1/16)"
+        ],
+        "traits": [
+          "HP + 50",
+          "アクアボディ",
+          "アタック + 3",
+          "バスターからうち (1/4)",
+          "CS暴発 (1/16)"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B009",
+        "version": 6,
+        "name": "シェルキー",
+        "capacity_mb": 8,
+        "address": null,
+        "parameters": [
+          "アクアボディ",
+          "ラピッド + 4"
+        ],
+        "abilities": [
+          "B + 左でシールド"
+        ],
+        "traits": [
+          "アクアボディ",
+          "ラピッド + 4",
+          "B + 左でシールド"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B010",
+        "version": 6,
+        "name": "マグニッカー",
+        "capacity_mb": 7,
+        "address": null,
+        "parameters": [
+          "HP + 30",
+          "エレキボディ"
+        ],
+        "abilities": [
+          "バスターついか",
+          "CSで右やじるし"
+        ],
+        "traits": [
+          "HP + 30",
+          "エレキボディ",
+          "バスターついか",
+          "CSで右やじるし"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B011",
+        "version": 6,
+        "name": "メテマージ",
+        "capacity_mb": 15,
+        "address": null,
+        "parameters": [
+          "HP + 5%",
+          "ファイアボディ"
+        ],
+        "abilities": [
+          "B + 左でメテオ3",
+          "いどうバグ"
+        ],
+        "traits": [
+          "HP + 5%",
+          "ファイアボディ",
+          "B + 左でメテオ3",
+          "いどうバグ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B012",
+        "version": 6,
+        "name": "モモグラン",
+        "capacity_mb": 6,
+        "address": null,
+        "parameters": [
+          "HP - 70"
+        ],
+        "abilities": [
+          "Bためインビジ",
+          "ラッシュサポート"
+        ],
+        "traits": [
+          "HP - 70",
+          "Bためインビジ",
+          "ラッシュサポート"
+        ],
+        "charge_shot": "Bためインビジ",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B013",
+        "version": 6,
+        "name": "ニドキャスター",
+        "capacity_mb": 10,
+        "address": null,
+        "parameters": [
+          "アタック + 1",
+          "ラピッド + 1",
+          "チャージ + 1"
+        ],
+        "abilities": [
+          "スーパーアーマー",
+          "ココロバグ"
+        ],
+        "traits": [
+          "アタック + 1",
+          "ラピッド + 1",
+          "チャージ + 1",
+          "スーパーアーマー",
+          "ココロバグ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B014",
+        "version": 6,
+        "name": "ツインズ",
+        "capacity_mb": 15,
+        "address": null,
+        "parameters": [
+          "HP + 100",
+          "アタック + 1"
+        ],
+        "abilities": [
+          "CSついかこうか",
+          "チップリカバリー (20)"
+        ],
+        "traits": [
+          "HP + 100",
+          "アタック + 1",
+          "CSついかこうか",
+          "チップリカバリー (20)"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B015",
+        "version": 6,
+        "name": "ウォーラ",
+        "capacity_mb": 12,
+        "address": null,
+        "parameters": [
+          "HP + 60",
+          "カスタム + 1"
+        ],
+        "abilities": [
+          "Fバリア"
+        ],
+        "traits": [
+          "HP + 60",
+          "カスタム + 1",
+          "Fバリア"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B016",
+        "version": 6,
+        "name": "キルブー",
+        "capacity_mb": 24,
+        "address": null,
+        "parameters": [
+          "HP - 20%",
+          "ウッドボディ"
+        ],
+        "abilities": [
+          "ステータスガード",
+          "BためBランス",
+          "いどうでクサムラ (1/4)"
+        ],
+        "traits": [
+          "HP - 20%",
+          "ウッドボディ",
+          "ステータスガード",
+          "BためBランス",
+          "いどうでクサムラ (1/4)"
+        ],
+        "charge_shot": "BためBランス",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B017",
+        "version": 6,
+        "name": "トトポール",
+        "capacity_mb": 13,
+        "address": null,
+        "parameters": [
+          "ファイアボディ",
+          "メガフォルダ + 1"
+        ],
+        "abilities": [
+          "チップリカバリー (40)",
+          "カスタムHPバグ (Lv1)"
+        ],
+        "traits": [
+          "ファイアボディ",
+          "メガフォルダ + 1",
+          "チップリカバリー (40)",
+          "カスタムHPバグ (Lv1)"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B018",
+        "version": 6,
+        "name": "キャノガード",
+        "capacity_mb": 10,
+        "address": null,
+        "parameters": [],
+        "abilities": [
+          "フロートシューズ",
+          "Bためキャノン",
+          "B + 左でシールド"
+        ],
+        "traits": [
+          "フロートシューズ",
+          "Bためキャノン",
+          "B + 左でシールド"
+        ],
+        "charge_shot": "Bためキャノン",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B019",
+        "version": 6,
+        "name": "スカラビア",
+        "capacity_mb": 7,
+        "address": null,
+        "parameters": [
+          "HP - 70"
+        ],
+        "abilities": [
+          "CSにこんらん",
+          "カスタムHPバグ"
+        ],
+        "traits": [
+          "HP - 70",
+          "CSにこんらん",
+          "カスタムHPバグ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B020",
+        "version": 6,
+        "name": "ドラグリン",
+        "capacity_mb": 11,
+        "address": null,
+        "parameters": [
+          "HP + 5%",
+          "ファイアボディ"
+        ],
+        "abilities": [
+          "ステータスバグ (Lv1)"
+        ],
+        "traits": [
+          "HP + 5%",
+          "ファイアボディ",
+          "ステータスバグ (Lv1)"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B021",
+        "version": 6,
+        "name": "マリーナ",
+        "capacity_mb": 14,
+        "address": null,
+        "parameters": [
+          "HP + 90",
+          "アクアボディ"
+        ],
+        "abilities": [
+          "スーパーアーマー",
+          "Fバブルラップ"
+        ],
+        "traits": [
+          "HP + 90",
+          "アクアボディ",
+          "スーパーアーマー",
+          "Fバブルラップ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B022",
+        "version": 6,
+        "name": "ドルダーラ",
+        "capacity_mb": 12,
+        "address": null,
+        "parameters": [
+          "HP + 130",
+          "ファイアボディ"
+        ],
+        "abilities": [
+          "BためチャージS",
+          "バトルHPバグ"
+        ],
+        "traits": [
+          "HP + 130",
+          "ファイアボディ",
+          "BためチャージS",
+          "バトルHPバグ"
+        ],
+        "charge_shot": "BためチャージS",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B023",
+        "version": 6,
+        "name": "ガンナー",
+        "capacity_mb": 11,
+        "address": null,
+        "parameters": [
+          "HP + 70"
+        ],
+        "abilities": [
+          "アンダーシャツ",
+          "Bためマシンガン"
+        ],
+        "traits": [
+          "HP + 70",
+          "アンダーシャツ",
+          "Bためマシンガン"
+        ],
+        "charge_shot": "Bためマシンガン",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B024",
+        "version": 6,
+        "name": "パルフォロン",
+        "capacity_mb": 13,
+        "address": null,
+        "parameters": [
+          "エレキボディ"
+        ],
+        "abilities": [
+          "BためエレキP",
+          "ココロバグ"
+        ],
+        "traits": [
+          "エレキボディ",
+          "BためエレキP",
+          "ココロバグ"
+        ],
+        "charge_shot": "BためエレキP",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B025",
+        "version": 6,
+        "name": "ボムコーン",
+        "capacity_mb": 16,
+        "address": null,
+        "parameters": [
+          "HP + 110",
+          "ウッドボディ"
+        ],
+        "abilities": [
+          "BためコーンS",
+          "ダメージこんらん"
+        ],
+        "traits": [
+          "HP + 110",
+          "ウッドボディ",
+          "BためコーンS",
+          "ダメージこんらん"
+        ],
+        "charge_shot": "BためコーンS",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B026",
+        "version": 6,
+        "name": "モリキュー",
+        "capacity_mb": 6,
+        "address": null,
+        "parameters": [
+          "ウッドボディ"
+        ],
+        "abilities": [
+          "バスタークサムラ (1/2)",
+          "BためチャージS",
+          "カスタムダメージ"
+        ],
+        "traits": [
+          "ウッドボディ",
+          "バスタークサムラ (1/2)",
+          "BためチャージS",
+          "カスタムダメージ"
+        ],
+        "charge_shot": "BためチャージS",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B027",
+        "version": 6,
+        "name": "ハニホー",
+        "capacity_mb": 12,
+        "address": null,
+        "parameters": [
+          "HP - 10%",
+          "ウッドボディ"
+        ],
+        "abilities": [
+          "エアシューズ",
+          "B + 左でRハニー"
+        ],
+        "traits": [
+          "HP - 10%",
+          "ウッドボディ",
+          "エアシューズ",
+          "B + 左でRハニー"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B028",
+        "version": 6,
+        "name": "ナイトメア",
+        "capacity_mb": 5,
+        "address": null,
+        "parameters": [
+          "HP + 20"
+        ],
+        "abilities": [
+          "ココロバグ",
+          "ステータスバグ (Lv1)"
+        ],
+        "traits": [
+          "HP + 20",
+          "ココロバグ",
+          "ステータスバグ (Lv1)"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B029",
+        "version": 6,
+        "name": "スナーム",
+        "capacity_mb": 11,
+        "address": null,
+        "parameters": [
+          "アタック + 3",
+          "ラピッド - 1",
+          "チャージ - 1"
+        ],
+        "abilities": [
+          "BためサンドW"
+        ],
+        "traits": [
+          "アタック + 3",
+          "ラピッド - 1",
+          "チャージ - 1",
+          "BためサンドW"
+        ],
+        "charge_shot": "BためサンドW",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B030",
+        "version": 6,
+        "name": "アサシンメカ",
+        "capacity_mb": 22,
+        "address": null,
+        "parameters": [
+          "HP + 10%"
+        ],
+        "abilities": [
+          "B + 左でMソード",
+          "バトルHPバグ (Lv2)"
+        ],
+        "traits": [
+          "HP + 10%",
+          "B + 左でMソード",
+          "バトルHPバグ (Lv2)"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B031",
+        "version": 6,
+        "name": "ストーンマン",
+        "capacity_mb": 45,
+        "address": null,
+        "parameters": [
+          "HP + 360"
+        ],
+        "abilities": [
+          "スーパーアーマー",
+          "いどうでヒビ (1/8)"
+        ],
+        "traits": [
+          "HP + 360",
+          "スーパーアーマー",
+          "いどうでヒビ (1/8)"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B032",
+        "version": 6,
+        "name": "カラードマン",
+        "capacity_mb": 32,
+        "address": null,
+        "parameters": [
+          "HP + 210"
+        ],
+        "abilities": [
+          "CSにこんらん",
+          "B + 左",
+          "ステータスバグ (Lv1)"
+        ],
+        "traits": [
+          "HP + 210",
+          "CSにこんらん",
+          "B + 左",
+          "ステータスバグ (Lv1)"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B033",
+        "version": 6,
+        "name": "シャークマン",
+        "capacity_mb": 35,
+        "address": null,
+        "parameters": [
+          "HP + 180",
+          "アクアボディ",
+          "アタック + 2",
+          "ラピッド + 2",
+          "チャージ + 2"
+        ],
+        "abilities": [],
+        "traits": [
+          "HP + 180",
+          "アクアボディ",
+          "アタック + 2",
+          "ラピッド + 2",
+          "チャージ + 2"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B034",
+        "version": 6,
+        "name": "ファラオマン",
+        "capacity_mb": 35,
+        "address": null,
+        "parameters": [
+          "HP + 5%",
+          "ギガフォルダ + 1"
+        ],
+        "abilities": [
+          "フロートシューズ",
+          "BためチャージS"
+        ],
+        "traits": [
+          "HP + 5%",
+          "ギガフォルダ + 1",
+          "フロートシューズ",
+          "BためチャージS"
+        ],
+        "charge_shot": "BためチャージS",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B035",
+        "version": 6,
+        "name": "エアーマン",
+        "capacity_mb": 34,
+        "address": null,
+        "parameters": [
+          "HP + 150"
+        ],
+        "abilities": [
+          "バスター右はし",
+          "Bためトルネード",
+          "Fバリア",
+          "バスターからうち"
+        ],
+        "traits": [
+          "HP + 150",
+          "バスター右はし",
+          "Bためトルネード",
+          "Fバリア",
+          "バスターからうち"
+        ],
+        "charge_shot": "Bためトルネード",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B036",
+        "version": 6,
+        "name": "フリーズマン",
+        "capacity_mb": 30,
+        "address": null,
+        "parameters": [
+          "HP - 5%",
+          "アクアボディ"
+        ],
+        "abilities": [
+          "バスターこおり",
+          "Fバリア200"
+        ],
+        "traits": [
+          "HP - 5%",
+          "アクアボディ",
+          "バスターこおり",
+          "Fバリア200"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B037",
+        "version": 6,
+        "name": "サンダーマン",
+        "capacity_mb": 36,
+        "address": null,
+        "parameters": [
+          "エレキボディ",
+          "カスタム - 1"
+        ],
+        "abilities": [
+          "BためEソード",
+          "チップリカバリー (10)",
+          "バトルHPバグ (Lv1)"
+        ],
+        "traits": [
+          "エレキボディ",
+          "カスタム - 1",
+          "BためEソード",
+          "チップリカバリー (10)",
+          "バトルHPバグ (Lv1)"
+        ],
+        "charge_shot": "BためEソード",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B038",
+        "version": 6,
+        "name": "ナパームマン",
+        "capacity_mb": 39,
+        "address": null,
+        "parameters": [
+          "ファイアボディ",
+          "アタック + 1",
+          "ラピッド + 4"
+        ],
+        "abilities": [
+          "Bためビッグボム",
+          "カスタムHPバグ (Lv1)"
+        ],
+        "traits": [
+          "ファイアボディ",
+          "アタック + 1",
+          "ラピッド + 4",
+          "Bためビッグボム",
+          "カスタムHPバグ (Lv1)"
+        ],
+        "charge_shot": "Bためビッグボム",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B039",
+        "version": 6,
+        "name": "プラントマン",
+        "capacity_mb": 42,
+        "address": null,
+        "parameters": [
+          "HP - 80",
+          "ウッドボディ",
+          "メガフォルダ + 2"
+        ],
+        "abilities": [
+          "ステータスガード",
+          "CSでクサムラ"
+        ],
+        "traits": [
+          "HP - 80",
+          "ウッドボディ",
+          "メガフォルダ + 2",
+          "ステータスガード",
+          "CSでクサムラ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B040",
+        "version": 6,
+        "name": "ミストマン",
+        "capacity_mb": 37,
+        "address": null,
+        "parameters": [
+          "HP + 260"
+        ],
+        "abilities": [
+          "バスターどくぬま (1/2)",
+          "チップリカバリー"
+        ],
+        "traits": [
+          "HP + 260",
+          "バスターどくぬま (1/2)",
+          "チップリカバリー"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B041",
+        "version": 6,
+        "name": "ボウルマン",
+        "capacity_mb": 30,
+        "address": null,
+        "parameters": [
+          "HP + 100",
+          "カスタム + 1"
+        ],
+        "abilities": [
+          "フロートシューズ",
+          "Bためバルカン"
+        ],
+        "traits": [
+          "HP + 100",
+          "カスタム + 1",
+          "フロートシューズ",
+          "Bためバルカン"
+        ],
+        "charge_shot": "Bためバルカン",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B042",
+        "version": 6,
+        "name": "ダークマン",
+        "capacity_mb": 25,
+        "address": null,
+        "parameters": [],
+        "abilities": [
+          "Bためニンギョウ",
+          "いどうバグ",
+          "カスタムダメージ (50)"
+        ],
+        "traits": [
+          "Bためニンギョウ",
+          "いどうバグ",
+          "カスタムダメージ (50)"
+        ],
+        "charge_shot": "Bためニンギョウ",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B043",
+        "version": 6,
+        "name": "タップマン",
+        "capacity_mb": 28,
+        "address": null,
+        "parameters": [
+          "HP + 10%"
+        ],
+        "abilities": [
+          "BためチャージS",
+          "バスターからうち",
+          "BボタンでCS暴発 (1/8)",
+          "ダメージHPバグ"
+        ],
+        "traits": [
+          "HP + 10%",
+          "BためチャージS",
+          "バスターからうち",
+          "BボタンでCS暴発 (1/8)",
+          "ダメージHPバグ"
+        ],
+        "charge_shot": "BためチャージS",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B044",
+        "version": 6,
+        "name": "ケンドーマン",
+        "capacity_mb": 38,
+        "address": null,
+        "parameters": [
+          "HP + 20%"
+        ],
+        "abilities": [
+          "BためBソード",
+          "バスターからうち (1/4)",
+          "CS暴発 (1/16)"
+        ],
+        "traits": [
+          "HP + 20%",
+          "BためBソード",
+          "バスターからうち (1/4)",
+          "CS暴発 (1/16)"
+        ],
+        "charge_shot": "BためBソード",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B045",
+        "version": 6,
+        "name": "コールドマン",
+        "capacity_mb": 34,
+        "address": null,
+        "parameters": [
+          "アクアボディ",
+          "アタック - 1"
+        ],
+        "abilities": [
+          "CSでトウケツ",
+          "いどうでこおり (1/8)"
+        ],
+        "traits": [
+          "アクアボディ",
+          "アタック - 1",
+          "CSでトウケツ",
+          "いどうでこおり (1/8)"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B046",
+        "version": 6,
+        "name": "サーチマン",
+        "capacity_mb": 37,
+        "address": null,
+        "parameters": [
+          "HP + 5%"
+        ],
+        "abilities": [
+          "エアシューズ",
+          "BためサークルG",
+          "サーチシャッフル"
+        ],
+        "traits": [
+          "HP + 5%",
+          "エアシューズ",
+          "BためサークルG",
+          "サーチシャッフル"
+        ],
+        "charge_shot": "BためサークルG",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B047",
+        "version": 6,
+        "name": "クラウドマン",
+        "capacity_mb": 40,
+        "address": null,
+        "parameters": [
+          "HP + 230",
+          "エレキボディ",
+          "メガフォルダ - 1"
+        ],
+        "abilities": [
+          "BためサンダーB"
+        ],
+        "traits": [
+          "HP + 230",
+          "エレキボディ",
+          "メガフォルダ - 1",
+          "BためサンダーB"
+        ],
+        "charge_shot": "BためサンダーB",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B048",
+        "version": 6,
+        "name": "フットマン",
+        "capacity_mb": 48,
+        "address": null,
+        "parameters": [
+          "HP + 25%"
+        ],
+        "abilities": [
+          "スーパーアーマー",
+          "アンダーシャツ",
+          "ヘビーゲージ"
+        ],
+        "traits": [
+          "HP + 25%",
+          "スーパーアーマー",
+          "アンダーシャツ",
+          "ヘビーゲージ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B049",
+        "version": 6,
+        "name": "チャージマン",
+        "capacity_mb": 31,
+        "address": null,
+        "parameters": [
+          "アタック + 3",
+          "チャージ + 4"
+        ],
+        "abilities": [
+          "BためチャージS",
+          "パネルバグ"
+        ],
+        "traits": [
+          "アタック + 3",
+          "チャージ + 4",
+          "BためチャージS",
+          "パネルバグ"
+        ],
+        "charge_shot": "BためチャージS",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B050",
+        "version": 6,
+        "name": "テングマン",
+        "capacity_mb": 34,
+        "address": null,
+        "parameters": [
+          "アタック - 1"
+        ],
+        "abilities": [
+          "エアシューズ",
+          "BためFラケット",
+          "ビートサポート"
+        ],
+        "traits": [
+          "アタック - 1",
+          "エアシューズ",
+          "BためFラケット",
+          "ビートサポート"
+        ],
+        "charge_shot": "BためFラケット",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B051",
+        "version": 6,
+        "name": "ダイブマン",
+        "capacity_mb": 42,
+        "address": null,
+        "parameters": [
+          "HP + 320",
+          "アクアボディ",
+          "カスタム - 2",
+          "メガフォルダ + 1"
+        ],
+        "abilities": [
+          "BためWショット"
+        ],
+        "traits": [
+          "HP + 320",
+          "アクアボディ",
+          "カスタム - 2",
+          "メガフォルダ + 1",
+          "BためWショット"
+        ],
+        "charge_shot": "BためWショット",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B052",
+        "version": 6,
+        "name": "ジャッジマン",
+        "capacity_mb": 38,
+        "address": null,
+        "parameters": [
+          "HP - 10%",
+          "カスタム + 2"
+        ],
+        "abilities": [
+          "BためSパニシュ",
+          "ノーマルゲージ"
+        ],
+        "traits": [
+          "HP - 10%",
+          "カスタム + 2",
+          "BためSパニシュ",
+          "ノーマルゲージ"
+        ],
+        "charge_shot": "BためSパニシュ",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-B053",
+        "version": 6,
+        "name": "エレメントマン",
+        "capacity_mb": 33,
+        "address": null,
+        "parameters": [
+          "HP + 150"
+        ],
+        "abilities": [
+          "バスタークサムラ (1/2)",
+          "BためチャージS",
+          "CSでコオリ",
+          "パネルバグ"
+        ],
+        "traits": [
+          "HP + 150",
+          "バスタークサムラ (1/2)",
+          "BためチャージS",
+          "CSでコオリ",
+          "パネルバグ"
+        ],
+        "charge_shot": "BためチャージS",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-C001",
+        "version": 6,
+        "name": "パンク",
+        "capacity_mb": 50,
+        "address": null,
+        "parameters": [
+          "HP + 400"
+        ],
+        "abilities": [
+          "スーパーアーマー",
+          "CSにこんらん",
+          "B + 左リフレクト"
+        ],
+        "traits": [
+          "HP + 400",
+          "スーパーアーマー",
+          "CSにこんらん",
+          "B + 左リフレクト"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-C002",
+        "version": 6,
+        "name": "ダークロックマン",
+        "capacity_mb": 80,
+        "address": null,
+        "parameters": [
+          "アタック + 3"
+        ],
+        "abilities": [
+          "バスターどくぬま (1/2)",
+          "BためDソード",
+          "ココロバグ",
+          "バトルHPバグ (Lv4)"
+        ],
+        "traits": [
+          "アタック + 3",
+          "バスターどくぬま (1/2)",
+          "BためDソード",
+          "ココロバグ",
+          "バトルHPバグ (Lv4)"
+        ],
+        "charge_shot": "BためDソード",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-C003",
+        "version": 6,
+        "name": "ソウルバトラーのカスタマイズ",
+        "capacity_mb": 66,
+        "address": null,
+        "parameters": [
+          "アタック + 4",
+          "ラピッド + 4",
+          "チャージ + 4"
+        ],
+        "abilities": [
+          "スーパーアーマー",
+          "BためSバルカン"
+        ],
+        "traits": [
+          "アタック + 4",
+          "ラピッド + 4",
+          "チャージ + 4",
+          "スーパーアーマー",
+          "BためSバルカン"
+        ],
+        "charge_shot": "BためSバルカン",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-C004",
+        "version": 6,
+        "name": "名人のちょうぜつカスタマイズ",
+        "capacity_mb": 69,
+        "address": null,
+        "parameters": [
+          "カスタム + 3",
+          "メガフォルダ + 2",
+          "ギガフォルダ + 2"
+        ],
+        "abilities": [
+          "Fドリームオーラ"
+        ],
+        "traits": [
+          "カスタム + 3",
+          "メガフォルダ + 2",
+          "ギガフォルダ + 2",
+          "Fドリームオーラ"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-C005",
+        "version": 6,
+        "name": "フォルテBX",
+        "capacity_mb": 70,
+        "address": null,
+        "parameters": [],
+        "abilities": [
+          "スーパーアーマー",
+          "フロートシューズ",
+          "エアシューズ",
+          "トリプルバスター",
+          "BためSバスター"
+        ],
+        "traits": [
+          "スーパーアーマー",
+          "フロートシューズ",
+          "エアシューズ",
+          "トリプルバスター",
+          "BためSバスター"
+        ],
+        "charge_shot": "BためSバスター",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-C006",
+        "version": 6,
+        "name": "ジャンゴ",
+        "capacity_mb": 52,
+        "address": null,
+        "parameters": [
+          "HP + 200"
+        ],
+        "abilities": [
+          "ステータスガード",
+          "アンダーシャツ",
+          "Bためガンデル"
+        ],
+        "traits": [
+          "HP + 200",
+          "ステータスガード",
+          "アンダーシャツ",
+          "Bためガンデル"
+        ],
+        "charge_shot": "Bためガンデル",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-C007",
+        "version": 6,
+        "name": "ハクシャク",
+        "capacity_mb": 60,
+        "address": null,
+        "parameters": [
+          "メガフォルダ + 1"
+        ],
+        "abilities": [
+          "BためBレイン",
+          "ステータスバグ (Lv2)"
+        ],
+        "traits": [
+          "メガフォルダ + 1",
+          "BためBレイン",
+          "ステータスバグ (Lv2)"
+        ],
+        "charge_shot": "BためBレイン",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-C008",
+        "version": 6,
+        "name": "ロックマンゼロ",
+        "capacity_mb": 45,
+        "address": null,
+        "parameters": [],
+        "abilities": [
+          "Bボタンソード",
+          "BためZセイバー",
+          "クイックゲージ"
+        ],
+        "traits": [
+          "Bボタンソード",
+          "BためZセイバー",
+          "クイックゲージ"
+        ],
+        "charge_shot": "BためZセイバー",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-C009",
+        "version": 6,
+        "name": "電脳獣グレイガ",
+        "capacity_mb": 70,
+        "address": null,
+        "parameters": [
+          "HP + 600",
+          "アタック + 4",
+          "ラピッド + 4"
+        ],
+        "abilities": [
+          "スーパーアーマー",
+          "カスタムHPバグ (Lv2)"
+        ],
+        "traits": [
+          "HP + 600",
+          "アタック + 4",
+          "ラピッド + 4",
+          "スーパーアーマー",
+          "カスタムHPバグ (Lv2)"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-C010",
+        "version": 6,
+        "name": "電脳獣ファルザー",
+        "capacity_mb": 70,
+        "address": null,
+        "parameters": [
+          "HP + 40%"
+        ],
+        "abilities": [
+          "フロートシューズ",
+          "エアシューズ",
+          "バトルHPバグ (Lv1)"
+        ],
+        "traits": [
+          "HP + 40%",
+          "フロートシューズ",
+          "エアシューズ",
+          "バトルHPバグ (Lv1)"
+        ],
+        "charge_shot": null,
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-D001",
+        "version": 6,
+        "name": "フォルテクロスロックマン （グレイガ）",
+        "capacity_mb": 70,
+        "address": null,
+        "parameters": [
+          "HP + 200",
+          "ノーマルボディ",
+          "メガフォルダ - 2"
+        ],
+        "abilities": [
+          "スーパーアーマー",
+          "トリプルバスター",
+          "BためSバスター"
+        ],
+        "traits": [
+          "HP + 200",
+          "ノーマルボディ",
+          "メガフォルダ - 2",
+          "スーパーアーマー",
+          "トリプルバスター",
+          "BためSバスター"
+        ],
+        "charge_shot": "BためSバスター",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      },
+      {
+        "id": "137-D001-フォルテクロスロックマン-ファルザ",
+        "version": 6,
+        "name": "フォルテクロスロックマン （ファルザー）",
+        "capacity_mb": 70,
+        "address": null,
+        "parameters": [
+          "HP + 20%",
+          "ノーマルボディ",
+          "メガフォルダ - 2"
+        ],
+        "abilities": [
+          "フロートシューズ",
+          "トリプルバスター",
+          "BためヘルズR"
+        ],
+        "traits": [
+          "HP + 20%",
+          "ノーマルボディ",
+          "メガフォルダ - 2",
+          "フロートシューズ",
+          "トリプルバスター",
+          "BためヘルズR"
+        ],
+        "charge_shot": "BためヘルズR",
+        "banned": false,
+        "source_url": "https://exenetbattle.donburako.com/cardlistexe6.html"
+      }
+    ]
+  }
+}
